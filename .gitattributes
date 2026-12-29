@@ -6,3 +6,6 @@
 *.md text eol=lf
 *.txt text eol=lf
 kanto/placements.json -text
+LICENSE text eol=lf
+distribution/LICENSE text eol=lf
+notices/FRLG-ENGINE-BETA-LICENSE.txt -text

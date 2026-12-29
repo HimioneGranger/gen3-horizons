@@ -1,5 +1,9 @@
 # Gen 3 Horizons 0.3.0-rc.3
 
+Based on Gen 3 Horizons by HimioneGranger (https://github.com/HimioneGranger/gen3-horizons)
+
+**Internal integration packages.** Keep these full-module ZIPs in private testing. The separate [source kit](distribution/README.md) reproduces the local change from an authorized input without shipping the original renderer. See [attribution](ATTRIBUTION.md).
+
 A unified private candidate for FireRed, LeafGreen, Ruby, Sapphire and Emerald. Pick one ZIP for the host platform. Each contains only the changed renderer module, including both copies on Quest.
 
 ## What changed
@@ -18,4 +22,4 @@ Use the ZIPs with the matching **3890** source before generating update hashes o
 - Checked 202 active Hoenn entries, three intentional crater exclusions and nine returns to Route 126. All 2,866 modeled border rows matched the accepted reference. These rows check geometry, including 21 existing layer changes.
 - The desktop regression samples the Route 121 and 122 shore, Route 123, Lilycove, Mt. Pyre, Fallarbor, Southern Island, Sootopolis, Route 126, the Kanto Route 21 corridor, Safari and Sevii. Camera obstruction and empty directions limit visual coverage. The tests do not certify every viewpoint.
 
-**Private draft.** Before public distribution, clear the inherited artwork and renderer permissions in [NOTICE.md]. Validate the signed host on target hardware, including Quest stereo, memory and setting persistence. No signed game builds, saved games or QA captures are included.
+The four local 3890 input profiles reproduced the same three reviewed overlays with the source kit. The 3892 stage recognized the integrated module. Read [distribution notes](NOTICE.md) before sharing. Signed host checks for Quest stereo, memory and setting persistence remain separate. No signed game builds, saved games or QA captures are included.

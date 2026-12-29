@@ -1,5 +1,9 @@
 # Gen 3 Horizons
 
+Based on Gen 3 Horizons by HimioneGranger (https://github.com/HimioneGranger/gen3-horizons)
+
+Original Horizons code and documentation use [GPLv3 with attribution](ATTRIBUTION.md). For the standalone patch builder use the [source kit](distribution/README.md). This private development tree also holds material outside that grant.
+
 One renderer extension covers **FireRed, LeafGreen, Ruby, Sapphire and Emerald**. Turn on **Regional Horizons** (`contextual_horizons`) in the host game profile. The renderer selects Kanto, Sevii or Hoenn automatically. The same setting controls the layered scenery across the five games.
 
 **Private preview · 0.3.0-rc.3** · [Release notes](RELEASE.md) · [Distribution status](NOTICE.md)
@@ -22,6 +26,7 @@ Use Python 3.11 or newer and LuaJIT. Run these commands from the repository root
 python -B tests/check.py
 python -B tests/release.py
 python -B tests/unified.py
+python -B distribution/check.py
 mkdir dist
 python -B package.py pc clean-windows-3890.zip dist/gen3-horizons-3890-pc.zip
 python -B package.py ios clean-3890.ipa dist/gen3-horizons-3890-ios.zip
