@@ -1,0 +1,1820 @@
+{
+  "RU_ROUTE111": [
+    "corridor",
+    0,
+    0,
+    40,
+    140,
+    "Route111",
+    "Route111"
+  ],
+  "RU_MAUVILLE_CITY": [
+    "corridor",
+    0,
+    140,
+    40,
+    20,
+    "Route111",
+    "MauvilleCity"
+  ],
+  "RU_ROUTE113": [
+    "corridor",
+    -100,
+    0,
+    100,
+    20,
+    "Route111",
+    "Route113"
+  ],
+  "RU_ROUTE112": [
+    "corridor",
+    -40,
+    20,
+    40,
+    60,
+    "Route111",
+    "Route112"
+  ],
+  "RU_ROUTE110": [
+    "corridor",
+    0,
+    160,
+    40,
+    100,
+    "Route111",
+    "Route110"
+  ],
+  "RU_ROUTE117": [
+    "corridor",
+    -60,
+    140,
+    60,
+    20,
+    "Route111",
+    "Route117"
+  ],
+  "RU_ROUTE118": [
+    "corridor",
+    40,
+    140,
+    80,
+    20,
+    "Route111",
+    "Route118"
+  ],
+  "RU_FALLARBOR_TOWN": [
+    "corridor",
+    -120,
+    0,
+    20,
+    20,
+    "Route111",
+    "FallarborTown"
+  ],
+  "RU_LAVARIDGE_TOWN": [
+    "corridor",
+    -60,
+    60,
+    20,
+    20,
+    "Route111",
+    "LavaridgeTown"
+  ],
+  "RU_SLATEPORT_CITY": [
+    "coast",
+    0,
+    260,
+    40,
+    60,
+    "Route111",
+    "SlateportCity"
+  ],
+  "RU_ROUTE103": [
+    "lowland",
+    -80,
+    220,
+    80,
+    20,
+    "Route111",
+    "Route103"
+  ],
+  "RU_VERDANTURF_TOWN": [
+    "corridor",
+    -80,
+    140,
+    20,
+    20,
+    "Route111",
+    "VerdanturfTown"
+  ],
+  "RU_ROUTE119": [
+    "rainforest",
+    80,
+    0,
+    40,
+    140,
+    "Route111",
+    "Route119"
+  ],
+  "RU_ROUTE123": [
+    "uplands",
+    120,
+    140,
+    140,
+    20,
+    "Route111",
+    "Route123"
+  ],
+  "RU_ROUTE114": [
+    "uplands",
+    -160,
+    0,
+    40,
+    80,
+    "Route111",
+    "Route114"
+  ],
+  "RU_ROUTE109": [
+    "coast",
+    0,
+    320,
+    40,
+    60,
+    "Route111",
+    "Route109"
+  ],
+  "RU_ROUTE134": [
+    "ocean",
+    40,
+    260,
+    80,
+    40,
+    "Route111",
+    "Route134"
+  ],
+  "RU_OLDALE_TOWN": [
+    "lowland",
+    -80,
+    240,
+    20,
+    20,
+    "Route111",
+    "OldaleTown"
+  ],
+  "RU_ROUTE116": [
+    "lowland",
+    -160,
+    120,
+    100,
+    20,
+    "Route111",
+    "Route116"
+  ],
+  "RU_FORTREE_CITY": [
+    "rainforest",
+    120,
+    0,
+    40,
+    20,
+    "Route111",
+    "FortreeCity"
+  ],
+  "RU_ROUTE122": [
+    "ocean",
+    220,
+    100,
+    40,
+    40,
+    "Route111",
+    "Route122"
+  ],
+  "RU_ROUTE115": [
+    "coast",
+    -200,
+    40,
+    40,
+    80,
+    "Route111",
+    "Route115"
+  ],
+  "RU_ROUTE108": [
+    "coast",
+    -60,
+    360,
+    60,
+    20,
+    "Route111",
+    "Route108"
+  ],
+  "RU_ROUTE133": [
+    "ocean",
+    120,
+    260,
+    80,
+    40,
+    "Route111",
+    "Route133"
+  ],
+  "RU_ROUTE101": [
+    "lowland",
+    -80,
+    260,
+    20,
+    20,
+    "Route111",
+    "Route101"
+  ],
+  "RU_ROUTE102": [
+    "lowland",
+    -130,
+    240,
+    50,
+    20,
+    "Route111",
+    "Route102"
+  ],
+  "RU_RUSTBORO_CITY": [
+    "lowland",
+    -200,
+    120,
+    40,
+    60,
+    "Route111",
+    "RustboroCity"
+  ],
+  "RU_ROUTE120": [
+    "rainforest",
+    160,
+    0,
+    40,
+    100,
+    "Route111",
+    "Route120"
+  ],
+  "RU_ROUTE121": [
+    "rainforest",
+    200,
+    80,
+    80,
+    20,
+    "Route111",
+    "Route121"
+  ],
+  "RU_ROUTE107": [
+    "coast",
+    -120,
+    360,
+    60,
+    20,
+    "Route111",
+    "Route107"
+  ],
+  "RU_ROUTE132": [
+    "stilt-town",
+    200,
+    260,
+    80,
+    40,
+    "Route111",
+    "Route132"
+  ],
+  "RU_LITTLEROOT_TOWN": [
+    "lowland",
+    -80,
+    280,
+    20,
+    20,
+    "Route111",
+    "LittlerootTown"
+  ],
+  "RU_PETALBURG_CITY": [
+    "lowland",
+    -160,
+    230,
+    30,
+    30,
+    "Route111",
+    "PetalburgCity"
+  ],
+  "RU_ROUTE104": [
+    "lowland",
+    -200,
+    180,
+    40,
+    80,
+    "Route111",
+    "Route104"
+  ],
+  "RU_LILYCOVE_CITY": [
+    "port",
+    280,
+    70,
+    80,
+    40,
+    "Route111",
+    "LilycoveCity"
+  ],
+  "RU_DEWFORD_TOWN": [
+    "coast",
+    -140,
+    360,
+    20,
+    20,
+    "Route111",
+    "DewfordTown"
+  ],
+  "RU_PACIFIDLOG_TOWN": [
+    "stilt-town",
+    280,
+    260,
+    20,
+    40,
+    "Route111",
+    "PacifidlogTown"
+  ],
+  "RU_ROUTE105": [
+    "coast",
+    -200,
+    260,
+    40,
+    80,
+    "Route111",
+    "Route105"
+  ],
+  "RU_ROUTE124": [
+    "ocean",
+    360,
+    60,
+    80,
+    80,
+    "Route111",
+    "Route124"
+  ],
+  "RU_ROUTE106": [
+    "coast",
+    -200,
+    340,
+    80,
+    20,
+    "Route111",
+    "Route106"
+  ],
+  "RU_ROUTE131": [
+    "stilt-town",
+    300,
+    260,
+    60,
+    40,
+    "Route111",
+    "Route131"
+  ],
+  "RU_ROUTE126": [
+    "ocean",
+    360,
+    140,
+    80,
+    80,
+    "Route111",
+    "Route126"
+  ],
+  "RU_ROUTE125": [
+    "ocean",
+    440,
+    60,
+    80,
+    40,
+    "Route111",
+    "Route125"
+  ],
+  "RU_MOSSDEEP_CITY": [
+    "ocean",
+    440,
+    100,
+    80,
+    40,
+    "Route111",
+    "MossdeepCity"
+  ],
+  "RU_ROUTE130": [
+    "ocean",
+    360,
+    260,
+    80,
+    40,
+    "Route111",
+    "Route130"
+  ],
+  "RU_ROUTE127": [
+    "ocean",
+    440,
+    140,
+    80,
+    80,
+    "Route111",
+    "Route127"
+  ],
+  "RU_ROUTE129": [
+    "ocean",
+    440,
+    260,
+    80,
+    40,
+    "Route111",
+    "Route129"
+  ],
+  "RU_ROUTE128": [
+    "ocean",
+    440,
+    220,
+    120,
+    40,
+    "Route111",
+    "Route128"
+  ],
+  "RU_EVER_GRANDE_CITY": [
+    "ocean",
+    560,
+    180,
+    40,
+    80,
+    "Route111",
+    "EverGrandeCity"
+  ],
+  "RU_ABANDONED_SHIP_DECK": [
+    "ocean",
+    -11.5,
+    -10.5,
+    23,
+    21,
+    "AbandonedShip_Deck",
+    "AbandonedShip_Deck"
+  ],
+  "RU_BATTLE_TOWER_OUTSIDE": [
+    "ocean",
+    -14.5,
+    -15.0,
+    29,
+    30,
+    "BattleTower_Outside",
+    "BattleTower_Outside"
+  ],
+  "RU_JAGGED_PASS": [
+    "volcanic",
+    -15.0,
+    -23.0,
+    30,
+    46,
+    "JaggedPass",
+    "JaggedPass"
+  ],
+  "RU_MT_CHIMNEY": [
+    "volcanic",
+    -20.0,
+    -23.5,
+    40,
+    47,
+    "MtChimney",
+    "MtChimney"
+  ],
+  "RU_MT_PYRE_EXTERIOR": [
+    "mountain-island",
+    -19.0,
+    -25.5,
+    38,
+    51,
+    "MtPyre_Exterior",
+    "MtPyre_Exterior"
+  ],
+  "RU_MT_PYRE_SUMMIT": [
+    "mountain-island",
+    -25.0,
+    -18.5,
+    50,
+    37,
+    "MtPyre_Summit",
+    "MtPyre_Summit"
+  ],
+  "RU_PETALBURG_WOODS": [
+    "dense-woods",
+    -24.0,
+    -22.0,
+    48,
+    44,
+    "PetalburgWoods",
+    "PetalburgWoods"
+  ],
+  "RU_SAFARI_ZONE_NORTHEAST": [
+    "rainforest",
+    -20.0,
+    -20.0,
+    40,
+    40,
+    "SafariZone_Northeast",
+    "SafariZone_Northeast"
+  ],
+  "RU_SAFARI_ZONE_NORTHWEST": [
+    "rainforest",
+    -60.0,
+    -20.0,
+    40,
+    40,
+    "SafariZone_Northeast",
+    "SafariZone_Northwest"
+  ],
+  "RU_SAFARI_ZONE_SOUTHEAST": [
+    "rainforest",
+    -20.0,
+    20.0,
+    40,
+    40,
+    "SafariZone_Northeast",
+    "SafariZone_Southeast"
+  ],
+  "RU_SAFARI_ZONE_SOUTHWEST": [
+    "rainforest",
+    -60.0,
+    20.0,
+    40,
+    40,
+    "SafariZone_Northeast",
+    "SafariZone_Southwest"
+  ],
+  "RU_SKY_PILLAR_OUTSIDE": [
+    "mountain-island",
+    -14.0,
+    -11.5,
+    28,
+    23,
+    "SkyPillar_Outside",
+    "SkyPillar_Outside"
+  ],
+  "RU_SKY_PILLAR_TOP": [
+    "mountain-island",
+    -13.5,
+    -12.0,
+    27,
+    24,
+    "SkyPillar_Top",
+    "SkyPillar_Top"
+  ],
+  "RU_SOOTOPOLIS_CITY": [
+    "crater",
+    -30.0,
+    -30.0,
+    60,
+    60,
+    "SootopolisCity",
+    "SootopolisCity"
+  ],
+  "RU_SOUTHERN_ISLAND_EXTERIOR": [
+    "coast",
+    -16.5,
+    -15.0,
+    33,
+    30,
+    "SouthernIsland_Exterior",
+    "SouthernIsland_Exterior"
+  ],
+  "SA_ROUTE111": [
+    "corridor",
+    0,
+    0,
+    40,
+    140,
+    "Route111",
+    "Route111"
+  ],
+  "SA_MAUVILLE_CITY": [
+    "corridor",
+    0,
+    140,
+    40,
+    20,
+    "Route111",
+    "MauvilleCity"
+  ],
+  "SA_ROUTE113": [
+    "corridor",
+    -100,
+    0,
+    100,
+    20,
+    "Route111",
+    "Route113"
+  ],
+  "SA_ROUTE112": [
+    "corridor",
+    -40,
+    20,
+    40,
+    60,
+    "Route111",
+    "Route112"
+  ],
+  "SA_ROUTE110": [
+    "corridor",
+    0,
+    160,
+    40,
+    100,
+    "Route111",
+    "Route110"
+  ],
+  "SA_ROUTE117": [
+    "corridor",
+    -60,
+    140,
+    60,
+    20,
+    "Route111",
+    "Route117"
+  ],
+  "SA_ROUTE118": [
+    "corridor",
+    40,
+    140,
+    80,
+    20,
+    "Route111",
+    "Route118"
+  ],
+  "SA_FALLARBOR_TOWN": [
+    "corridor",
+    -120,
+    0,
+    20,
+    20,
+    "Route111",
+    "FallarborTown"
+  ],
+  "SA_LAVARIDGE_TOWN": [
+    "corridor",
+    -60,
+    60,
+    20,
+    20,
+    "Route111",
+    "LavaridgeTown"
+  ],
+  "SA_SLATEPORT_CITY": [
+    "coast",
+    0,
+    260,
+    40,
+    60,
+    "Route111",
+    "SlateportCity"
+  ],
+  "SA_ROUTE103": [
+    "lowland",
+    -80,
+    220,
+    80,
+    20,
+    "Route111",
+    "Route103"
+  ],
+  "SA_VERDANTURF_TOWN": [
+    "corridor",
+    -80,
+    140,
+    20,
+    20,
+    "Route111",
+    "VerdanturfTown"
+  ],
+  "SA_ROUTE119": [
+    "rainforest",
+    80,
+    0,
+    40,
+    140,
+    "Route111",
+    "Route119"
+  ],
+  "SA_ROUTE123": [
+    "uplands",
+    120,
+    140,
+    140,
+    20,
+    "Route111",
+    "Route123"
+  ],
+  "SA_ROUTE114": [
+    "uplands",
+    -160,
+    0,
+    40,
+    80,
+    "Route111",
+    "Route114"
+  ],
+  "SA_ROUTE109": [
+    "coast",
+    0,
+    320,
+    40,
+    60,
+    "Route111",
+    "Route109"
+  ],
+  "SA_ROUTE134": [
+    "ocean",
+    40,
+    260,
+    80,
+    40,
+    "Route111",
+    "Route134"
+  ],
+  "SA_OLDALE_TOWN": [
+    "lowland",
+    -80,
+    240,
+    20,
+    20,
+    "Route111",
+    "OldaleTown"
+  ],
+  "SA_ROUTE116": [
+    "lowland",
+    -160,
+    120,
+    100,
+    20,
+    "Route111",
+    "Route116"
+  ],
+  "SA_FORTREE_CITY": [
+    "rainforest",
+    120,
+    0,
+    40,
+    20,
+    "Route111",
+    "FortreeCity"
+  ],
+  "SA_ROUTE122": [
+    "ocean",
+    220,
+    100,
+    40,
+    40,
+    "Route111",
+    "Route122"
+  ],
+  "SA_ROUTE115": [
+    "coast",
+    -200,
+    40,
+    40,
+    80,
+    "Route111",
+    "Route115"
+  ],
+  "SA_ROUTE108": [
+    "coast",
+    -60,
+    360,
+    60,
+    20,
+    "Route111",
+    "Route108"
+  ],
+  "SA_ROUTE133": [
+    "ocean",
+    120,
+    260,
+    80,
+    40,
+    "Route111",
+    "Route133"
+  ],
+  "SA_ROUTE101": [
+    "lowland",
+    -80,
+    260,
+    20,
+    20,
+    "Route111",
+    "Route101"
+  ],
+  "SA_ROUTE102": [
+    "lowland",
+    -130,
+    240,
+    50,
+    20,
+    "Route111",
+    "Route102"
+  ],
+  "SA_RUSTBORO_CITY": [
+    "lowland",
+    -200,
+    120,
+    40,
+    60,
+    "Route111",
+    "RustboroCity"
+  ],
+  "SA_ROUTE120": [
+    "rainforest",
+    160,
+    0,
+    40,
+    100,
+    "Route111",
+    "Route120"
+  ],
+  "SA_ROUTE121": [
+    "rainforest",
+    200,
+    80,
+    80,
+    20,
+    "Route111",
+    "Route121"
+  ],
+  "SA_ROUTE107": [
+    "coast",
+    -120,
+    360,
+    60,
+    20,
+    "Route111",
+    "Route107"
+  ],
+  "SA_ROUTE132": [
+    "stilt-town",
+    200,
+    260,
+    80,
+    40,
+    "Route111",
+    "Route132"
+  ],
+  "SA_LITTLEROOT_TOWN": [
+    "lowland",
+    -80,
+    280,
+    20,
+    20,
+    "Route111",
+    "LittlerootTown"
+  ],
+  "SA_PETALBURG_CITY": [
+    "lowland",
+    -160,
+    230,
+    30,
+    30,
+    "Route111",
+    "PetalburgCity"
+  ],
+  "SA_ROUTE104": [
+    "lowland",
+    -200,
+    180,
+    40,
+    80,
+    "Route111",
+    "Route104"
+  ],
+  "SA_LILYCOVE_CITY": [
+    "port",
+    280,
+    70,
+    80,
+    40,
+    "Route111",
+    "LilycoveCity"
+  ],
+  "SA_DEWFORD_TOWN": [
+    "coast",
+    -140,
+    360,
+    20,
+    20,
+    "Route111",
+    "DewfordTown"
+  ],
+  "SA_PACIFIDLOG_TOWN": [
+    "stilt-town",
+    280,
+    260,
+    20,
+    40,
+    "Route111",
+    "PacifidlogTown"
+  ],
+  "SA_ROUTE105": [
+    "coast",
+    -200,
+    260,
+    40,
+    80,
+    "Route111",
+    "Route105"
+  ],
+  "SA_ROUTE124": [
+    "ocean",
+    360,
+    60,
+    80,
+    80,
+    "Route111",
+    "Route124"
+  ],
+  "SA_ROUTE106": [
+    "coast",
+    -200,
+    340,
+    80,
+    20,
+    "Route111",
+    "Route106"
+  ],
+  "SA_ROUTE131": [
+    "stilt-town",
+    300,
+    260,
+    60,
+    40,
+    "Route111",
+    "Route131"
+  ],
+  "SA_ROUTE126": [
+    "ocean",
+    360,
+    140,
+    80,
+    80,
+    "Route111",
+    "Route126"
+  ],
+  "SA_ROUTE125": [
+    "ocean",
+    440,
+    60,
+    80,
+    40,
+    "Route111",
+    "Route125"
+  ],
+  "SA_MOSSDEEP_CITY": [
+    "ocean",
+    440,
+    100,
+    80,
+    40,
+    "Route111",
+    "MossdeepCity"
+  ],
+  "SA_ROUTE130": [
+    "ocean",
+    360,
+    260,
+    80,
+    40,
+    "Route111",
+    "Route130"
+  ],
+  "SA_ROUTE127": [
+    "ocean",
+    440,
+    140,
+    80,
+    80,
+    "Route111",
+    "Route127"
+  ],
+  "SA_ROUTE129": [
+    "ocean",
+    440,
+    260,
+    80,
+    40,
+    "Route111",
+    "Route129"
+  ],
+  "SA_ROUTE128": [
+    "ocean",
+    440,
+    220,
+    120,
+    40,
+    "Route111",
+    "Route128"
+  ],
+  "SA_EVER_GRANDE_CITY": [
+    "ocean",
+    560,
+    180,
+    40,
+    80,
+    "Route111",
+    "EverGrandeCity"
+  ],
+  "SA_ABANDONED_SHIP_DECK": [
+    "ocean",
+    -11.5,
+    -10.5,
+    23,
+    21,
+    "AbandonedShip_Deck",
+    "AbandonedShip_Deck"
+  ],
+  "SA_BATTLE_TOWER_OUTSIDE": [
+    "ocean",
+    -14.5,
+    -15.0,
+    29,
+    30,
+    "BattleTower_Outside",
+    "BattleTower_Outside"
+  ],
+  "SA_JAGGED_PASS": [
+    "volcanic",
+    -15.0,
+    -23.0,
+    30,
+    46,
+    "JaggedPass",
+    "JaggedPass"
+  ],
+  "SA_MT_CHIMNEY": [
+    "volcanic",
+    -20.0,
+    -23.5,
+    40,
+    47,
+    "MtChimney",
+    "MtChimney"
+  ],
+  "SA_MT_PYRE_EXTERIOR": [
+    "mountain-island",
+    -19.0,
+    -25.5,
+    38,
+    51,
+    "MtPyre_Exterior",
+    "MtPyre_Exterior"
+  ],
+  "SA_MT_PYRE_SUMMIT": [
+    "mountain-island",
+    -25.0,
+    -18.5,
+    50,
+    37,
+    "MtPyre_Summit",
+    "MtPyre_Summit"
+  ],
+  "SA_PETALBURG_WOODS": [
+    "dense-woods",
+    -24.0,
+    -22.0,
+    48,
+    44,
+    "PetalburgWoods",
+    "PetalburgWoods"
+  ],
+  "SA_SAFARI_ZONE_NORTHEAST": [
+    "rainforest",
+    -20.0,
+    -20.0,
+    40,
+    40,
+    "SafariZone_Northeast",
+    "SafariZone_Northeast"
+  ],
+  "SA_SAFARI_ZONE_NORTHWEST": [
+    "rainforest",
+    -60.0,
+    -20.0,
+    40,
+    40,
+    "SafariZone_Northeast",
+    "SafariZone_Northwest"
+  ],
+  "SA_SAFARI_ZONE_SOUTHEAST": [
+    "rainforest",
+    -20.0,
+    20.0,
+    40,
+    40,
+    "SafariZone_Northeast",
+    "SafariZone_Southeast"
+  ],
+  "SA_SAFARI_ZONE_SOUTHWEST": [
+    "rainforest",
+    -60.0,
+    20.0,
+    40,
+    40,
+    "SafariZone_Northeast",
+    "SafariZone_Southwest"
+  ],
+  "SA_SKY_PILLAR_OUTSIDE": [
+    "mountain-island",
+    -14.0,
+    -11.5,
+    28,
+    23,
+    "SkyPillar_Outside",
+    "SkyPillar_Outside"
+  ],
+  "SA_SKY_PILLAR_TOP": [
+    "mountain-island",
+    -13.5,
+    -12.0,
+    27,
+    24,
+    "SkyPillar_Top",
+    "SkyPillar_Top"
+  ],
+  "SA_SOOTOPOLIS_CITY": [
+    "crater",
+    -30.0,
+    -30.0,
+    60,
+    60,
+    "SootopolisCity",
+    "SootopolisCity"
+  ],
+  "SA_SOUTHERN_ISLAND_EXTERIOR": [
+    "coast",
+    -16.5,
+    -15.0,
+    33,
+    30,
+    "SouthernIsland_Exterior",
+    "SouthernIsland_Exterior"
+  ],
+  "EM_ROUTE111": [
+    "corridor",
+    0,
+    0,
+    40,
+    140,
+    "Route111",
+    "Route111"
+  ],
+  "EM_MAUVILLE_CITY": [
+    "corridor",
+    0,
+    140,
+    40,
+    20,
+    "Route111",
+    "MauvilleCity"
+  ],
+  "EM_ROUTE113": [
+    "corridor",
+    -100,
+    0,
+    100,
+    20,
+    "Route111",
+    "Route113"
+  ],
+  "EM_ROUTE112": [
+    "corridor",
+    -40,
+    20,
+    40,
+    60,
+    "Route111",
+    "Route112"
+  ],
+  "EM_ROUTE110": [
+    "corridor",
+    0,
+    160,
+    40,
+    100,
+    "Route111",
+    "Route110"
+  ],
+  "EM_ROUTE117": [
+    "corridor",
+    -60,
+    140,
+    60,
+    20,
+    "Route111",
+    "Route117"
+  ],
+  "EM_ROUTE118": [
+    "corridor",
+    40,
+    140,
+    80,
+    20,
+    "Route111",
+    "Route118"
+  ],
+  "EM_FALLARBOR_TOWN": [
+    "corridor",
+    -120,
+    0,
+    20,
+    20,
+    "Route111",
+    "FallarborTown"
+  ],
+  "EM_LAVARIDGE_TOWN": [
+    "corridor",
+    -60,
+    60,
+    20,
+    20,
+    "Route111",
+    "LavaridgeTown"
+  ],
+  "EM_SLATEPORT_CITY": [
+    "coast",
+    0,
+    260,
+    40,
+    60,
+    "Route111",
+    "SlateportCity"
+  ],
+  "EM_ROUTE103": [
+    "lowland",
+    -80,
+    220,
+    80,
+    22,
+    "Route111",
+    "Route103"
+  ],
+  "EM_VERDANTURF_TOWN": [
+    "corridor",
+    -80,
+    140,
+    20,
+    20,
+    "Route111",
+    "VerdanturfTown"
+  ],
+  "EM_ROUTE119": [
+    "rainforest",
+    80,
+    0,
+    40,
+    140,
+    "Route111",
+    "Route119"
+  ],
+  "EM_ROUTE123": [
+    "uplands",
+    120,
+    140,
+    140,
+    20,
+    "Route111",
+    "Route123"
+  ],
+  "EM_ROUTE114": [
+    "uplands",
+    -160,
+    0,
+    40,
+    80,
+    "Route111",
+    "Route114"
+  ],
+  "EM_ROUTE109": [
+    "coast",
+    0,
+    320,
+    40,
+    63,
+    "Route111",
+    "Route109"
+  ],
+  "EM_ROUTE134": [
+    "ocean",
+    40,
+    260,
+    80,
+    40,
+    "Route111",
+    "Route134"
+  ],
+  "EM_OLDALE_TOWN": [
+    "lowland",
+    -80,
+    242,
+    20,
+    20,
+    "Route111",
+    "OldaleTown"
+  ],
+  "EM_ROUTE116": [
+    "lowland",
+    -160,
+    120,
+    100,
+    20,
+    "Route111",
+    "Route116"
+  ],
+  "EM_FORTREE_CITY": [
+    "rainforest",
+    120,
+    0,
+    40,
+    20,
+    "Route111",
+    "FortreeCity"
+  ],
+  "EM_ROUTE122": [
+    "ocean",
+    220,
+    100,
+    40,
+    40,
+    "Route111",
+    "Route122"
+  ],
+  "EM_ROUTE115": [
+    "coast",
+    -200,
+    40,
+    40,
+    80,
+    "Route111",
+    "Route115"
+  ],
+  "EM_ROUTE108": [
+    "coast",
+    -60,
+    360,
+    60,
+    20,
+    "Route111",
+    "Route108"
+  ],
+  "EM_ROUTE133": [
+    "ocean",
+    120,
+    260,
+    80,
+    40,
+    "Route111",
+    "Route133"
+  ],
+  "EM_ROUTE101": [
+    "lowland",
+    -80,
+    262,
+    20,
+    20,
+    "Route111",
+    "Route101"
+  ],
+  "EM_ROUTE102": [
+    "lowland",
+    -130,
+    242,
+    50,
+    20,
+    "Route111",
+    "Route102"
+  ],
+  "EM_RUSTBORO_CITY": [
+    "lowland",
+    -200,
+    120,
+    40,
+    60,
+    "Route111",
+    "RustboroCity"
+  ],
+  "EM_ROUTE120": [
+    "rainforest",
+    160,
+    0,
+    40,
+    100,
+    "Route111",
+    "Route120"
+  ],
+  "EM_ROUTE121": [
+    "rainforest",
+    200,
+    80,
+    80,
+    20,
+    "Route111",
+    "Route121"
+  ],
+  "EM_ROUTE107": [
+    "coast",
+    -120,
+    360,
+    60,
+    20,
+    "Route111",
+    "Route107"
+  ],
+  "EM_ROUTE132": [
+    "stilt-town",
+    200,
+    260,
+    80,
+    40,
+    "Route111",
+    "Route132"
+  ],
+  "EM_LITTLEROOT_TOWN": [
+    "lowland",
+    -80,
+    282,
+    20,
+    20,
+    "Route111",
+    "LittlerootTown"
+  ],
+  "EM_PETALBURG_CITY": [
+    "lowland",
+    -160,
+    232,
+    30,
+    30,
+    "Route111",
+    "PetalburgCity"
+  ],
+  "EM_ROUTE104": [
+    "lowland",
+    -200,
+    180,
+    40,
+    80,
+    "Route111",
+    "Route104"
+  ],
+  "EM_LILYCOVE_CITY": [
+    "port",
+    280,
+    70,
+    80,
+    40,
+    "Route111",
+    "LilycoveCity"
+  ],
+  "EM_DEWFORD_TOWN": [
+    "coast",
+    -140,
+    360,
+    20,
+    20,
+    "Route111",
+    "DewfordTown"
+  ],
+  "EM_PACIFIDLOG_TOWN": [
+    "stilt-town",
+    280,
+    260,
+    20,
+    40,
+    "Route111",
+    "PacifidlogTown"
+  ],
+  "EM_ROUTE105": [
+    "coast",
+    -200,
+    260,
+    40,
+    80,
+    "Route111",
+    "Route105"
+  ],
+  "EM_ROUTE124": [
+    "ocean",
+    360,
+    60,
+    80,
+    80,
+    "Route111",
+    "Route124"
+  ],
+  "EM_ROUTE106": [
+    "coast",
+    -200,
+    340,
+    80,
+    20,
+    "Route111",
+    "Route106"
+  ],
+  "EM_ROUTE131": [
+    "stilt-town",
+    300,
+    260,
+    60,
+    40,
+    "Route111",
+    "Route131"
+  ],
+  "EM_ROUTE126": [
+    "ocean",
+    360,
+    140,
+    80,
+    80,
+    "Route111",
+    "Route126"
+  ],
+  "EM_ROUTE125": [
+    "ocean",
+    440,
+    60,
+    80,
+    40,
+    "Route111",
+    "Route125"
+  ],
+  "EM_MOSSDEEP_CITY": [
+    "ocean",
+    440,
+    100,
+    80,
+    40,
+    "Route111",
+    "MossdeepCity"
+  ],
+  "EM_ROUTE130": [
+    "ocean",
+    360,
+    260,
+    80,
+    40,
+    "Route111",
+    "Route130"
+  ],
+  "EM_ROUTE127": [
+    "ocean",
+    440,
+    140,
+    80,
+    80,
+    "Route111",
+    "Route127"
+  ],
+  "EM_ROUTE129": [
+    "ocean",
+    440,
+    260,
+    80,
+    40,
+    "Route111",
+    "Route129"
+  ],
+  "EM_ROUTE128": [
+    "ocean",
+    440,
+    220,
+    120,
+    40,
+    "Route111",
+    "Route128"
+  ],
+  "EM_EVER_GRANDE_CITY": [
+    "ocean",
+    560,
+    180,
+    40,
+    80,
+    "Route111",
+    "EverGrandeCity"
+  ],
+  "EM_ABANDONED_SHIP_DECK": [
+    "ocean",
+    -11.5,
+    -10.5,
+    23,
+    21,
+    "AbandonedShip_Deck",
+    "AbandonedShip_Deck"
+  ],
+  "EM_BATTLE_FRONTIER_OUTSIDE_EAST": [
+    "ocean",
+    -36.0,
+    -36.0,
+    72,
+    72,
+    "BattleFrontier_OutsideEast",
+    "BattleFrontier_OutsideEast"
+  ],
+  "EM_BATTLE_FRONTIER_OUTSIDE_WEST": [
+    "ocean",
+    -92.0,
+    -36.0,
+    56,
+    72,
+    "BattleFrontier_OutsideEast",
+    "BattleFrontier_OutsideWest"
+  ],
+  "EM_BIRTH_ISLAND_EXTERIOR": [
+    "coast",
+    -15.0,
+    -15.0,
+    30,
+    30,
+    "BirthIsland_Exterior",
+    "BirthIsland_Exterior"
+  ],
+  "EM_BIRTH_ISLAND_HARBOR": [
+    "coast",
+    -8.5,
+    -6.5,
+    17,
+    13,
+    "BirthIsland_Harbor",
+    "BirthIsland_Harbor"
+  ],
+  "EM_FARAWAY_ISLAND_ENTRANCE": [
+    "coast",
+    -17.0,
+    -23.0,
+    34,
+    46,
+    "FarawayIsland_Entrance",
+    "FarawayIsland_Entrance"
+  ],
+  "EM_FARAWAY_ISLAND_INTERIOR": [
+    "dense-woods",
+    -14.5,
+    -13.0,
+    29,
+    26,
+    "FarawayIsland_Interior",
+    "FarawayIsland_Interior"
+  ],
+  "EM_JAGGED_PASS": [
+    "volcanic",
+    -15.0,
+    -23.0,
+    30,
+    46,
+    "JaggedPass",
+    "JaggedPass"
+  ],
+  "EM_MT_CHIMNEY": [
+    "volcanic",
+    -20.0,
+    -23.5,
+    40,
+    47,
+    "MtChimney",
+    "MtChimney"
+  ],
+  "EM_MT_PYRE_EXTERIOR": [
+    "mountain-island",
+    -19.0,
+    -25.5,
+    38,
+    51,
+    "MtPyre_Exterior",
+    "MtPyre_Exterior"
+  ],
+  "EM_MT_PYRE_SUMMIT": [
+    "mountain-island",
+    -25.0,
+    -18.5,
+    50,
+    37,
+    "MtPyre_Summit",
+    "MtPyre_Summit"
+  ],
+  "EM_NAVEL_ROCK_EXTERIOR": [
+    "mountain-island",
+    -10.5,
+    -12.0,
+    21,
+    24,
+    "NavelRock_Exterior",
+    "NavelRock_Exterior"
+  ],
+  "EM_NAVEL_ROCK_HARBOR": [
+    "mountain-island",
+    -8.5,
+    -6.5,
+    17,
+    13,
+    "NavelRock_Harbor",
+    "NavelRock_Harbor"
+  ],
+  "EM_NAVEL_ROCK_TOP": [
+    "mountain-island",
+    -12.5,
+    -14.0,
+    25,
+    28,
+    "NavelRock_Top",
+    "NavelRock_Top"
+  ],
+  "EM_PETALBURG_WOODS": [
+    "dense-woods",
+    -24.0,
+    -22.0,
+    48,
+    44,
+    "PetalburgWoods",
+    "PetalburgWoods"
+  ],
+  "EM_SAFARI_ZONE_NORTH": [
+    "rainforest",
+    -20.0,
+    -20.0,
+    40,
+    40,
+    "SafariZone_North",
+    "SafariZone_North"
+  ],
+  "EM_SAFARI_ZONE_NORTHWEST": [
+    "rainforest",
+    -60.0,
+    -20.0,
+    40,
+    40,
+    "SafariZone_North",
+    "SafariZone_Northwest"
+  ],
+  "EM_SAFARI_ZONE_SOUTH": [
+    "rainforest",
+    -20.0,
+    20.0,
+    40,
+    40,
+    "SafariZone_North",
+    "SafariZone_South"
+  ],
+  "EM_SAFARI_ZONE_NORTHEAST": [
+    "rainforest",
+    20.0,
+    -20.0,
+    40,
+    40,
+    "SafariZone_North",
+    "SafariZone_Northeast"
+  ],
+  "EM_SAFARI_ZONE_SOUTHWEST": [
+    "rainforest",
+    -60.0,
+    20.0,
+    40,
+    40,
+    "SafariZone_North",
+    "SafariZone_Southwest"
+  ],
+  "EM_SAFARI_ZONE_SOUTHEAST": [
+    "rainforest",
+    20.0,
+    20.0,
+    40,
+    40,
+    "SafariZone_North",
+    "SafariZone_Southeast"
+  ],
+  "EM_SKY_PILLAR_OUTSIDE": [
+    "mountain-island",
+    -14.0,
+    -11.5,
+    28,
+    23,
+    "SkyPillar_Outside",
+    "SkyPillar_Outside"
+  ],
+  "EM_SKY_PILLAR_TOP": [
+    "mountain-island",
+    -13.5,
+    -12.0,
+    27,
+    24,
+    "SkyPillar_Top",
+    "SkyPillar_Top"
+  ],
+  "EM_SOOTOPOLIS_CITY": [
+    "crater",
+    -30.0,
+    -30.0,
+    60,
+    60,
+    "SootopolisCity",
+    "SootopolisCity"
+  ],
+  "EM_SOUTHERN_ISLAND_EXTERIOR": [
+    "coast",
+    -16.5,
+    -15.0,
+    33,
+    30,
+    "SouthernIsland_Exterior",
+    "SouthernIsland_Exterior"
+  ]
+}

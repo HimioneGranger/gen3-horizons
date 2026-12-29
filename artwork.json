@@ -1,0 +1,167 @@
+{
+  "art/ash-far-r1.png": {
+    "sha256": "2e1cbf9af6ec01d62da2844f307772a94a1ba5ff0992cdd5df34b65132d2e068",
+    "width": 2172,
+    "height": 724
+  },
+  "art/ash-middle-r3.png": {
+    "sha256": "f7a8e28e526119ab9229b54e6093dc8c4ee357595f2f5ac8c66e41c8948a2515",
+    "width": 2172,
+    "height": 724
+  },
+  "art/ash-near-r1.png": {
+    "sha256": "90d37ceaf23c6adeb5f533668a6ec97e2de2569a0951fe608aba5837fb338c11",
+    "width": 2172,
+    "height": 724
+  },
+  "art/canopy-town-middle-r2.png": {
+    "sha256": "fd3cdc9345d379ba23307c57d62060e5aa0d74f6036f5f84a6f716bc2b17fc85",
+    "width": 2172,
+    "height": 724
+  },
+  "art/coast-far-r1.png": {
+    "sha256": "3bc4d814c38fbbdd9f4a37d45d3cf7433d584ca88c7ed5f8875e5542b17a1c5c",
+    "width": 2172,
+    "height": 724
+  },
+  "art/coast-middle-r1.png": {
+    "sha256": "e7cd603d995b11babf2417fa81e83b9dc5d2b66d9192cb9ea26ac2b038d58e84",
+    "width": 2172,
+    "height": 724
+  },
+  "art/coast-near-r1.png": {
+    "sha256": "177f8790b19158c46507489629f15bb5d7d11cace535330cb33296f187b76eb2",
+    "width": 2172,
+    "height": 724
+  },
+  "art/corridor-r2.png": {
+    "sha256": "9acc6f38035f4932d046692546bef940fdcb4d15e599238cdc6fd11caf51c44b",
+    "width": 2172,
+    "height": 724
+  },
+  "art/crater-far-r1.png": {
+    "sha256": "04667f29b5a9443325bdc90c327b830112344123fd311d1d5d1bdfd8e2b707bf",
+    "width": 2171,
+    "height": 724
+  },
+  "art/crater-middle-r1.png": {
+    "sha256": "3f3afe6167679de61806c0ecf8fca115ace64ca7902a60686b440ec363bc5ea0",
+    "width": 2172,
+    "height": 724
+  },
+  "art/crater-near-r1.png": {
+    "sha256": "409d25a3994d1ce33e501ed9668ef98f1b9776d635233293cd90234ffddce2b8",
+    "width": 2172,
+    "height": 724
+  },
+  "art/dense-woods-middle-r2.png": {
+    "sha256": "04a0074aef0896a04701e80a1102e3d734f0ed049caaff41fc052ba00b2aa967",
+    "width": 2172,
+    "height": 724
+  },
+  "art/desert-far-r2.png": {
+    "sha256": "77d52f80e88812829af15480265905731d4cfb1143567b66f0e445abe0c69f4a",
+    "width": 2172,
+    "height": 724
+  },
+  "art/desert-middle-r2.png": {
+    "sha256": "a93a140f83ae26cff506f284d48d0a758fc1ca79443acb51aa21d8c0d21a60dd",
+    "width": 2172,
+    "height": 724
+  },
+  "art/desert-near-r3.png": {
+    "sha256": "7560e41a2ed6e29326e393000d08d1c4e5f8d545d446b44ed09d594060a089f2",
+    "width": 2172,
+    "height": 724
+  },
+  "art/frontier-middle-r1.png": {
+    "sha256": "1dce3d4c7b9608f109551d3f180f21ff651106b03fde6fcd99be51b2c310dcf3",
+    "width": 2172,
+    "height": 724
+  },
+  "art/inland-city-middle-r1.png": {
+    "sha256": "24281b82a9bc9abc18e5cd00beafb35f0fb4f8f930bd7b307a5fca4961647b77",
+    "width": 2172,
+    "height": 724
+  },
+  "art/lowland-far-r2.png": {
+    "sha256": "f3528df643c4781b60eeb22e34d7c3ac6fe4590a6c6cf96f240404ded69740d7",
+    "width": 2172,
+    "height": 724
+  },
+  "art/lowland-middle-r1.png": {
+    "sha256": "8ce00a5d2f467155c855a16dd636aa65fbaac2615a669b3f417a3f594b7ccb44",
+    "width": 2172,
+    "height": 724
+  },
+  "art/lowland-near-r3.png": {
+    "sha256": "14d8d0939e93944607bfdba5faf632bc1d43e28554f549c4c92dc656b6b88ce3",
+    "width": 2172,
+    "height": 724
+  },
+  "art/mountain-island-far-r1.png": {
+    "sha256": "2358ebdca8ae0c6cbc54a6cf62bdccb387890d90ae75474bf0f1c2a4de866759",
+    "width": 2172,
+    "height": 724
+  },
+  "art/ocean-far-r1.png": {
+    "sha256": "8ab5d5e10d41292cc9d5f33af53f1679ff4c1dcbf32451019a682fa1a4635b1c",
+    "width": 4096,
+    "height": 1365
+  },
+  "art/port-middle-r1.png": {
+    "sha256": "45698cd933717cfedcfc2f0368b1b6feedfff7fadad29361f63d5816691964d8",
+    "width": 2172,
+    "height": 724
+  },
+  "art/rainforest-far-r1.png": {
+    "sha256": "02ccc81fcb92060296d470a6715dd7632537b6ce8884a0b0d58a25929bbed4c8",
+    "width": 2172,
+    "height": 724
+  },
+  "art/rainforest-middle-r3.png": {
+    "sha256": "0396189fd19bc7ebe4ea22e8208679c8d4ff41e60e10b73d30490658f915abc2",
+    "width": 2172,
+    "height": 724
+  },
+  "art/rainforest-near-r2.png": {
+    "sha256": "1fc1e45ce797ad03563740ab15e997a00b016cdf2c7d11b42343ea2916656901",
+    "width": 2172,
+    "height": 724
+  },
+  "art/rural-middle-r1.png": {
+    "sha256": "f83170ff19e6ff5443c0d656eafa1e1233709112ecdd0c3ef7cf685c2ba6ee57",
+    "width": 2172,
+    "height": 724
+  },
+  "art/stilt-town-far-r6.png": {
+    "sha256": "174c64ef480ade5fc5abef8a56975f1906427cf78bcbaf1474459ba17f8f4a80",
+    "width": 4096,
+    "height": 1365
+  },
+  "art/stilt-town-middle-r8.png": {
+    "sha256": "a5c2c66e1d61afad8f2ba1939dd49d9a9a19652011b2ee249493cb9a8beaa76e",
+    "width": 4096,
+    "height": 1365
+  },
+  "art/uplands-far-r1.png": {
+    "sha256": "7757cd7a74dd9dd8ec002c7ac954c35bddeba896124954567f62fd58cfb6cf04",
+    "width": 2172,
+    "height": 724
+  },
+  "art/volcanic-far-r2.png": {
+    "sha256": "75deff69ad514e878bf825d2540dfbafc9ef31e042aa9b7eef62c2faa97955d7",
+    "width": 2172,
+    "height": 724
+  },
+  "art/volcanic-middle-r2.png": {
+    "sha256": "00ce773cd3e2daf02aaa6c284aa15dc9a2bf0795049309c1bfc496c434da330b",
+    "width": 2172,
+    "height": 724
+  },
+  "art/volcanic-near-r2.png": {
+    "sha256": "1ecd7babb580829b05dd456d9c2504e34bc20dc7552b99c4affd09639fbf855e",
+    "width": 2172,
+    "height": 724
+  }
+}

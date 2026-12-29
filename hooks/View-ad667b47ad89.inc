@@ -1,0 +1,1 @@
+   actualMirror=strength*pondParams.y;

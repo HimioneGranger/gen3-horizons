@@ -1,0 +1,793 @@
+{
+  "ios": {
+    "files": {
+      "gen3/hoenn/mods/FRLG_VOXEL/lib/clean/HoennHorizon.lua": {
+        "before": "9aa35bf75918c3c303c24265230e39c73b3ec8d7de8d1baae00dad020642e413",
+        "after": "756cd8a925d4bdd932696bce5abdedac51d7e8fe9cdf3e6da823b9751fe16454",
+        "edits": [
+          [
+            545,
+            546,
+            "profiles/3871/HoennHorizon-15a039730e79.inc"
+          ]
+        ],
+        "ocean": [
+          "EM_BATTLE_FRONTIER_OUTSIDE_EAST",
+          "EM_BATTLE_FRONTIER_OUTSIDE_WEST",
+          "RU_BATTLE_TOWER_OUTSIDE",
+          "SA_BATTLE_TOWER_OUTSIDE"
+        ]
+      },
+      "gen3/hoenn/mods/FRLG_VOXEL/lib/clean/HoennWater.lua": {
+        "before": "fb9ed3cd9c4b4d4ed72f683ccbc10c67e575cfb156dbf69e7b69340b306c2094",
+        "after": "1c1168a702bd6eded5318a70b1be6bbce259d183de10bd238b4dca2470c03646",
+        "edits": [
+          [
+            247,
+            248,
+            "profiles/3871/HoennWater-9a1fd3348a91.inc"
+          ]
+        ]
+      },
+      "gen3/hoenn/mods/FRLG_VOXEL/lib/render/Sea.lua": {
+        "before": "8199e856a8cfee6dc12a056694eb5aded6c7065c0e189c8c5ec9ec0830bc9148",
+        "after": "ace2f492f816eb8714fe050a9429e0d0af86d4881004694c1bf75d457276ddb2",
+        "edits": [
+          [
+            161,
+            161,
+            "profiles/3871/Sea-1f1c8d315446.inc"
+          ],
+          [
+            263,
+            264,
+            "profiles/3871/Sea-6f8eade7ce76.inc"
+          ]
+        ]
+      },
+      "gen3/hoenn/mods/FRLG_VOXEL/lib/render/View.lua": {
+        "before": "43ebfa857e6c29633ff72d649409721aed3c39203f68af9fb08b70eecd00623d",
+        "after": "8ddf76ef28324ed72971fde3ee6e3b504eb06263b3c30aa30fa474066de9f73d",
+        "edits": [
+          [
+            371,
+            372,
+            "profiles/3871/View-257641d6fcf6.inc"
+          ],
+          [
+            723,
+            724,
+            "profiles/3871/View-d6dd76288e3c.inc"
+          ],
+          [
+            794,
+            795,
+            "profiles/3871/View-da7b3d2c2029.inc"
+          ]
+        ]
+      },
+      "mods/FRLG_VOXEL/assets/horizons/placements.lua": {
+        "source": "kanto/placements.lua",
+        "after": "c9338ea7ec68ae687ee92e3ffa126fe1e9dc3023431db7384c82fac1589add0b",
+        "before": "69c45c21465f1066c08c0116d50e117fe79bef4c1f962dc30a34a2b9897cba6f"
+      },
+      "mods/FRLG_VOXEL/assets/horizons/saddle.png": {
+        "source": "kanto/saddle.png",
+        "after": "313f3a9b92aa36628affd7ffaebf30281e1fa63ac22f7f4fba6002087d1b5614"
+      },
+      "mods/FRLG_VOXEL/assets/horizons/placements.json": {
+        "source": "kanto/placements.json",
+        "after": "32f53d59980b1a3220b4ba3ec2f1ea8378437e7bc370eba9ac62f651463315f6",
+        "before": "96e11f4114c8736dc2bc807af5a6a47431fba772a033ce720c0bc66430dd0c2a"
+      },
+      "mods/FRLG_VOXEL/lib/render/Horizons.lua": {
+        "before": "2291faa47c2f7d6f573fcea55edd11f25db563e5d78f4cd36abb839707f0db41",
+        "after": "de08924697471c7a55c3122ee2b5f80862032dd81a278222b6fec8c696af9e01",
+        "edits": [
+          [
+            32,
+            32,
+            "hooks/Horizons-b392a3d3508a.inc"
+          ],
+          [
+            43,
+            43,
+            "hooks/Horizons-4e7fdad296be.inc"
+          ],
+          [
+            222,
+            222,
+            "hooks/Horizons-8777a028c617.inc"
+          ],
+          [
+            241,
+            241,
+            "hooks/Horizons-4f64c7e709ca.inc"
+          ]
+        ]
+      },
+      "mods/FRLG_VOXEL/lib/render/WaterSampling.lua": {
+        "before": "2decd97cb757302bf0382f7d47d96cd6b536c1ef9e24f93567a17a53ff117e26",
+        "after": "c2841c5b55d412f645fe163b5a0427faa08e445de7152b3b559bb430a5ddb884",
+        "edits": [
+          [
+            97,
+            97,
+            "profiles/3871/WaterSampling-6b827a106bc2.inc"
+          ]
+        ]
+      },
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/stilt-town-middle-r8.png": {
+        "before": "a5c2c66e1d61afad8f2ba1939dd49d9a9a19652011b2ee249493cb9a8beaa76e",
+        "source": "profiles/3871/stilt-south-r1.png",
+        "after": "d61a4d679327a320708bda10b073ae1d1c84174f72ae35fdd6b3e4a5092196ec"
+      }
+    },
+    "requires": {
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/ash-far-r1.png": "2e1cbf9af6ec01d62da2844f307772a94a1ba5ff0992cdd5df34b65132d2e068",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/ash-middle-r3.png": "f7a8e28e526119ab9229b54e6093dc8c4ee357595f2f5ac8c66e41c8948a2515",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/ash-near-r1.png": "90d37ceaf23c6adeb5f533668a6ec97e2de2569a0951fe608aba5837fb338c11",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/canopy-town-middle-r2.png": "fd3cdc9345d379ba23307c57d62060e5aa0d74f6036f5f84a6f716bc2b17fc85",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/chimney-1-depth.png": "48af0a5137203f7a0372aed4ea93dcca923f5809afa9e1a26415e7c62b0f9f5d",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/chimney-1.png": "0f06b124489157ce793c305949942b60db68f40f7e6479315f9e8387df83b5f2",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/chimney-2-depth.png": "76898c9d90842a4165029bb59dd73368c7b3559c70ef695a95a98fbe41d45650",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/chimney-2.png": "9dea55b913ae5c5b23d942b15831e264834dde651caa1e927c7a474c2f824270",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/chimney-3-depth.png": "8244d2f56f75569603decca36eaf2917e965785b1a8f75c4d6c235491a4e28ab",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/chimney-3.png": "5ff8c9ed7a29158135505db2065fc3b2cc3aa5c1dd27c55b7bdfb85581e15e09",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/coast-far-r1.png": "3bc4d814c38fbbdd9f4a37d45d3cf7433d584ca88c7ed5f8875e5542b17a1c5c",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/coast-middle-r1.png": "e7cd603d995b11babf2417fa81e83b9dc5d2b66d9192cb9ea26ac2b038d58e84",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/coast-near-r1.png": "177f8790b19158c46507489629f15bb5d7d11cace535330cb33296f187b76eb2",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/corridor-r2.png": "9acc6f38035f4932d046692546bef940fdcb4d15e599238cdc6fd11caf51c44b",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/crater-far-r1.png": "04667f29b5a9443325bdc90c327b830112344123fd311d1d5d1bdfd8e2b707bf",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/crater-middle-r1.png": "3f3afe6167679de61806c0ecf8fca115ace64ca7902a60686b440ec363bc5ea0",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/crater-near-r1.png": "409d25a3994d1ce33e501ed9668ef98f1b9776d635233293cd90234ffddce2b8",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/dense-woods-middle-r2.png": "04a0074aef0896a04701e80a1102e3d734f0ed049caaff41fc052ba00b2aa967",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/desert-far-r2.png": "77d52f80e88812829af15480265905731d4cfb1143567b66f0e445abe0c69f4a",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/desert-middle-r2.png": "a93a140f83ae26cff506f284d48d0a758fc1ca79443acb51aa21d8c0d21a60dd",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/desert-near-r3.png": "7560e41a2ed6e29326e393000d08d1c4e5f8d545d446b44ed09d594060a089f2",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/frontier-middle-r1.png": "1dce3d4c7b9608f109551d3f180f21ff651106b03fde6fcd99be51b2c310dcf3",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/inland-city-middle-r1.png": "24281b82a9bc9abc18e5cd00beafb35f0fb4f8f930bd7b307a5fca4961647b77",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/inlet-1.png": "142ead7eeaa36a442ad3437568d5621632112040639992c898856a8266176b2d",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/inlet-2.png": "de7ff9960f72e42385c09cd053e9931e3640e01cf04e03bd2383f5e0c1417d36",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/inlet-3.png": "40fdf403814ee0c103732a4a71245d39e8d9e8333a3938dad69c7f89ad4cca1d",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/lowland-far-r2.png": "f3528df643c4781b60eeb22e34d7c3ac6fe4590a6c6cf96f240404ded69740d7",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/lowland-middle-r1.png": "8ce00a5d2f467155c855a16dd636aa65fbaac2615a669b3f417a3f594b7ccb44",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/lowland-near-r3.png": "14d8d0939e93944607bfdba5faf632bc1d43e28554f549c4c92dc656b6b88ce3",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/mountain-island-far-r1.png": "2358ebdca8ae0c6cbc54a6cf62bdccb387890d90ae75474bf0f1c2a4de866759",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/ocean-far-r1.png": "8ab5d5e10d41292cc9d5f33af53f1679ff4c1dcbf32451019a682fa1a4635b1c",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/pass-1-depth.png": "9dcf741b38aebfb35f95a25bfe9ae2be07fd1bc7190699fa1f0298126a41650a",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/pass-1.png": "2408660c5124b23147c06d376861ea34b3e4c6c5d8d61cd35b6c3a6242435aa3",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/pass-2-depth.png": "c688d846d3b016b8c4f46a9c297e7d48196db8b4c03dff2eee744c9796f015d5",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/pass-2.png": "2e97f80d338fd018628cdfbbec905362366cfab61af223e5a786246a980ba1b8",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/pass-3-depth.png": "f304efa5835623e921fe5e979810267137617dcfe3943a644af69af947c1d550",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/pass-3.png": "8857ad8927823ef22c2e4bb4d48fc460c2585e8d7aedbc4f4c762c685e5faba8",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/port-middle-r1.png": "45698cd933717cfedcfc2f0368b1b6feedfff7fadad29361f63d5816691964d8",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/pyre-1-depth.png": "d3a2ed225f4fe32a5233cf9e13624594221a6d837ca11b1bfa5679b3444cdf7f",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/pyre-1.png": "c8b91db434869e3f5fef7223eec1f67a7da8821516a02b9007b3ac98333fd55b",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/pyre-2-depth.png": "2564afd87db535c74a3286807dc789ebb6ea860761c9ccd08434f9370cd2418d",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/pyre-2.png": "07189c02a99ac80524929bbda8d488b89f68e5fdddde12970610f6bcf5b54c0e",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/pyre-3-depth.png": "59d09bda2024208f8702b17bfb3a09e6b74c0fc902b0c15d7595aedc1aad6b23",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/pyre-3.png": "4f3e4d4419c8361d487c31fd91894cbdac5e6fcb93e08e7d17a80e330fe27675",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/rainforest-far-r1.png": "02ccc81fcb92060296d470a6715dd7632537b6ce8884a0b0d58a25929bbed4c8",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/rainforest-middle-r3.png": "0396189fd19bc7ebe4ea22e8208679c8d4ff41e60e10b73d30490658f915abc2",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/rainforest-near-r2.png": "1fc1e45ce797ad03563740ab15e997a00b016cdf2c7d11b42343ea2916656901",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/rural-middle-r1.png": "f83170ff19e6ff5443c0d656eafa1e1233709112ecdd0c3ef7cf685c2ba6ee57",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/spire-1.png": "ff9b735ac43fab9ba799166dd58d76d35f9a8fbc030e1b78ef5e9f5c4242d0f2",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/spire-2-depth.png": "2b2bedfdb5c843487deafdbb094a12a8e4ce75831bb5967a3af4226a56dbcaa7",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/spire-2.png": "cb68b44f3b7f22d76c1a8d28139c9ab737eacd61b9ff1b3ba163ced412a7e140",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/stilt-town-far-r6.png": "174c64ef480ade5fc5abef8a56975f1906427cf78bcbaf1474459ba17f8f4a80",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/uplands-far-r1.png": "7757cd7a74dd9dd8ec002c7ac954c35bddeba896124954567f62fd58cfb6cf04",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/volcanic-far-r2.png": "75deff69ad514e878bf825d2540dfbafc9ef31e042aa9b7eef62c2faa97955d7",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/volcanic-middle-r2.png": "00ce773cd3e2daf02aaa6c284aa15dc9a2bf0795049309c1bfc496c434da330b",
+      "gen3/hoenn/mods/FRLG_VOXEL/assets/hoenn-horizons/volcanic-near-r2.png": "1ecd7babb580829b05dd456d9c2504e34bc20dc7552b99c4affd09639fbf855e",
+      "mods/FRLG_VOXEL/assets/horizons/cape.png": "128e5535ccf136126c6b7fc5cb3d3ff0ee48b955bca63a2007657eecbdbaf556",
+      "mods/FRLG_VOXEL/assets/horizons/coastal.png": "ba16aaa07ec79cb9268adf803fd284e6b32c3f6eebb82559e66636b3d7cb02b8",
+      "mods/FRLG_VOXEL/assets/horizons/dry.png": "6ddbf778be8c7b78a09c1618525dd622c53e4e1db23cfca57b238480c906af5b",
+      "mods/FRLG_VOXEL/assets/horizons/eastern.png": "668aecbb59ffb87e053d0b6a261a31087e3c75cada48d3f7f7749554aadf4130",
+      "mods/FRLG_VOXEL/assets/horizons/forest.png": "09f09e6e640abf514291de1e9403f7b2e3891b175e95d9616b56f75e384130d8",
+      "mods/FRLG_VOXEL/assets/horizons/islands.png": "19b96842a00fb10c9ab6f87431a2daba2a256e5a42fd29d4aa696d6dad967b1c",
+      "mods/FRLG_VOXEL/assets/horizons/league.png": "1ccf739a3ddca67fe0e1e62f7d1ae6c82a2adf2087d666ae4e82d29ce05e4012",
+      "mods/FRLG_VOXEL/assets/horizons/northern.png": "2576dd9194dba87c82de4f2738c6ff1a5b8f3b3dd6134cb04bacdd8adbe9304f",
+      "mods/FRLG_VOXEL/assets/horizons/preserve2.png": "96e291b28339c458491d11daffcbc49b78cbf2b2e70812d6f4e135b202017fc8",
+      "mods/FRLG_VOXEL/assets/horizons/reserve1.png": "51f70d46fad464acca50cdd2af361d77aebf5671b22be67f3cf30fdb4603f3db",
+      "mods/FRLG_VOXEL/assets/horizons/reserve2.png": "ac360863baab8d01f60a70dd32a4afcb8e022d4c1765c82cb7c68a3ed9cad80c",
+      "mods/FRLG_VOXEL/assets/horizons/reserve3.png": "cc14215e5aad61990232883fdb130a79c81c34a1d62c6e8aa3a64fd8eb6e3212",
+      "mods/FRLG_VOXEL/assets/horizons/volcanic.png": "30f37dbdbe519cffc4fcd73ac47425d1e963953d14aa93f924df6c3bb48120f2",
+      "mods/FRLG_VOXEL/assets/horizons/woodland.png": "abb67c919ff6aea52e2b6484f314e6ef3acc1dac2041e8ffe9bfedb7c17f1a82",
+      "mods/FRLG_VOXEL/lib/render/NativeHorizonStyle.lua": "ceb10bba7bc35e1bc102afdb39b8c60d9fe809b1ef835aa6be6429cf26eef064",
+      "gen3/hoenn/mods/FRLG_VOXEL/lib/clean/CleanView.lua": "46ba801a1ac1ec88dc74b77f2093b941b65562f23db351e7bcc31314b2637010",
+      "gen3/hoenn/mods/FRLG_VOXEL/lib/clean/NativeFog.lua": "090893b89c11843643b8f1a8ebaf5daa0f611d4ad0c769395edeab07ce72c0b0",
+      "gen3/hoenn/mods/FRLG_VOXEL/lib/quest/WeatherHost.lua": "993232dc267039f6a2c2f5b65c036769b69994af68cbc1aabc76cd55dd13f58c",
+      "mods/FRLG_VOXEL/lib/render/Sea.lua": "49cef1e555a418d2aae596d909c8e36997e54e7b2f353828da379673f068bc8d",
+      "mods/FRLG_VOXEL/lib/render/Shaders.lua": "83c16003baac0c1de1961d3ad5f9a94c65d03f656c6a8656ac8193d8cb4dfec3"
+    }
+  },
+  "pc": {
+    "files": {
+      "mods/FRLG_VOXEL/hoenn/lib/clean/HoennHorizon.lua": {
+        "before": "9aa35bf75918c3c303c24265230e39c73b3ec8d7de8d1baae00dad020642e413",
+        "after": "756cd8a925d4bdd932696bce5abdedac51d7e8fe9cdf3e6da823b9751fe16454",
+        "edits": [
+          [
+            545,
+            546,
+            "profiles/3871/HoennHorizon-15a039730e79.inc"
+          ]
+        ],
+        "ocean": [
+          "EM_BATTLE_FRONTIER_OUTSIDE_EAST",
+          "EM_BATTLE_FRONTIER_OUTSIDE_WEST",
+          "RU_BATTLE_TOWER_OUTSIDE",
+          "SA_BATTLE_TOWER_OUTSIDE"
+        ]
+      },
+      "mods/FRLG_VOXEL/hoenn/lib/clean/HoennWater.lua": {
+        "before": "74918488dbeae1334940aab1677a7b332c10d064bed72dfe273e54bd4658e8d2",
+        "after": "6c62339ed36e53c0c4559df353eeacc7d090e666210b2b7bd96723379727e6f0",
+        "edits": [
+          [
+            259,
+            260,
+            "profiles/3871/HoennWater-9a1fd3348a91.inc"
+          ]
+        ]
+      },
+      "mods/FRLG_VOXEL/hoenn/lib/render/Sea.lua": {
+        "before": "8199e856a8cfee6dc12a056694eb5aded6c7065c0e189c8c5ec9ec0830bc9148",
+        "after": "ace2f492f816eb8714fe050a9429e0d0af86d4881004694c1bf75d457276ddb2",
+        "edits": [
+          [
+            161,
+            161,
+            "profiles/3871/Sea-1f1c8d315446.inc"
+          ],
+          [
+            263,
+            264,
+            "profiles/3871/Sea-6f8eade7ce76.inc"
+          ]
+        ]
+      },
+      "mods/FRLG_VOXEL/hoenn/lib/render/View.lua": {
+        "before": "76b85b36d5ee7813a1dcdcee01acc3f7cc89f839f5c9bd745ed4a9abbe7b423f",
+        "after": "ee6aea06317cffe6042b2a39c7a6abe3a583c2db047273c44652d103306a83eb",
+        "edits": [
+          [
+            369,
+            370,
+            "profiles/3871/View-257641d6fcf6.inc"
+          ],
+          [
+            729,
+            730,
+            "profiles/3871/View-d6dd76288e3c.inc"
+          ],
+          [
+            800,
+            801,
+            "profiles/3871/View-da7b3d2c2029.inc"
+          ]
+        ]
+      },
+      "mods/FRLG_VOXEL/assets/horizons/placements.lua": {
+        "source": "kanto/placements.lua",
+        "after": "c9338ea7ec68ae687ee92e3ffa126fe1e9dc3023431db7384c82fac1589add0b",
+        "before": "69c45c21465f1066c08c0116d50e117fe79bef4c1f962dc30a34a2b9897cba6f"
+      },
+      "mods/FRLG_VOXEL/assets/horizons/saddle.png": {
+        "source": "kanto/saddle.png",
+        "after": "313f3a9b92aa36628affd7ffaebf30281e1fa63ac22f7f4fba6002087d1b5614"
+      },
+      "mods/FRLG_VOXEL/assets/horizons/placements.json": {
+        "source": "kanto/placements.json",
+        "after": "32f53d59980b1a3220b4ba3ec2f1ea8378437e7bc370eba9ac62f651463315f6",
+        "before": "96e11f4114c8736dc2bc807af5a6a47431fba772a033ce720c0bc66430dd0c2a"
+      },
+      "mods/FRLG_VOXEL/lib/render/Horizons.lua": {
+        "before": "1aa33dd12be34ae58409961cef2bd4b0bae1cf655c8274cf5e670db6c217afd6",
+        "after": "f286bfe1b7b44f4eaf663e61087dc397c244d4ced8b7803a2cc707af56ff9b3d",
+        "edits": [
+          [
+            19,
+            20,
+            "hooks/Horizons-5c79e8d50bf5.inc"
+          ],
+          [
+            31,
+            31,
+            "hooks/Horizons-4e7fdad296be.inc"
+          ],
+          [
+            206,
+            206,
+            "hooks/Horizons-4f64c7e709ca.inc"
+          ]
+        ]
+      },
+      "mods/FRLG_VOXEL/lib/render/WaterSampling.lua": {
+        "before": "2decd97cb757302bf0382f7d47d96cd6b536c1ef9e24f93567a17a53ff117e26",
+        "after": "c2841c5b55d412f645fe163b5a0427faa08e445de7152b3b559bb430a5ddb884",
+        "edits": [
+          [
+            97,
+            97,
+            "profiles/3871/WaterSampling-6b827a106bc2.inc"
+          ]
+        ]
+      },
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/stilt-town-middle-r8.png": {
+        "before": "a5c2c66e1d61afad8f2ba1939dd49d9a9a19652011b2ee249493cb9a8beaa76e",
+        "source": "profiles/3871/stilt-south-r1.png",
+        "after": "d61a4d679327a320708bda10b073ae1d1c84174f72ae35fdd6b3e4a5092196ec"
+      }
+    },
+    "requires": {
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/ash-far-r1.png": "2e1cbf9af6ec01d62da2844f307772a94a1ba5ff0992cdd5df34b65132d2e068",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/ash-middle-r3.png": "f7a8e28e526119ab9229b54e6093dc8c4ee357595f2f5ac8c66e41c8948a2515",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/ash-near-r1.png": "90d37ceaf23c6adeb5f533668a6ec97e2de2569a0951fe608aba5837fb338c11",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/canopy-town-middle-r2.png": "fd3cdc9345d379ba23307c57d62060e5aa0d74f6036f5f84a6f716bc2b17fc85",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/chimney-1-depth.png": "48af0a5137203f7a0372aed4ea93dcca923f5809afa9e1a26415e7c62b0f9f5d",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/chimney-1.png": "0f06b124489157ce793c305949942b60db68f40f7e6479315f9e8387df83b5f2",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/chimney-2-depth.png": "76898c9d90842a4165029bb59dd73368c7b3559c70ef695a95a98fbe41d45650",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/chimney-2.png": "9dea55b913ae5c5b23d942b15831e264834dde651caa1e927c7a474c2f824270",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/chimney-3-depth.png": "8244d2f56f75569603decca36eaf2917e965785b1a8f75c4d6c235491a4e28ab",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/chimney-3.png": "5ff8c9ed7a29158135505db2065fc3b2cc3aa5c1dd27c55b7bdfb85581e15e09",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/coast-far-r1.png": "3bc4d814c38fbbdd9f4a37d45d3cf7433d584ca88c7ed5f8875e5542b17a1c5c",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/coast-middle-r1.png": "e7cd603d995b11babf2417fa81e83b9dc5d2b66d9192cb9ea26ac2b038d58e84",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/coast-near-r1.png": "177f8790b19158c46507489629f15bb5d7d11cace535330cb33296f187b76eb2",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/corridor-r2.png": "9acc6f38035f4932d046692546bef940fdcb4d15e599238cdc6fd11caf51c44b",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/crater-far-r1.png": "04667f29b5a9443325bdc90c327b830112344123fd311d1d5d1bdfd8e2b707bf",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/crater-middle-r1.png": "3f3afe6167679de61806c0ecf8fca115ace64ca7902a60686b440ec363bc5ea0",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/crater-near-r1.png": "409d25a3994d1ce33e501ed9668ef98f1b9776d635233293cd90234ffddce2b8",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/dense-woods-middle-r2.png": "04a0074aef0896a04701e80a1102e3d734f0ed049caaff41fc052ba00b2aa967",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/desert-far-r2.png": "77d52f80e88812829af15480265905731d4cfb1143567b66f0e445abe0c69f4a",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/desert-middle-r2.png": "a93a140f83ae26cff506f284d48d0a758fc1ca79443acb51aa21d8c0d21a60dd",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/desert-near-r3.png": "7560e41a2ed6e29326e393000d08d1c4e5f8d545d446b44ed09d594060a089f2",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/frontier-middle-r1.png": "1dce3d4c7b9608f109551d3f180f21ff651106b03fde6fcd99be51b2c310dcf3",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/inland-city-middle-r1.png": "24281b82a9bc9abc18e5cd00beafb35f0fb4f8f930bd7b307a5fca4961647b77",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/inlet-1.png": "142ead7eeaa36a442ad3437568d5621632112040639992c898856a8266176b2d",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/inlet-2.png": "de7ff9960f72e42385c09cd053e9931e3640e01cf04e03bd2383f5e0c1417d36",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/inlet-3.png": "40fdf403814ee0c103732a4a71245d39e8d9e8333a3938dad69c7f89ad4cca1d",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/lowland-far-r2.png": "f3528df643c4781b60eeb22e34d7c3ac6fe4590a6c6cf96f240404ded69740d7",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/lowland-middle-r1.png": "8ce00a5d2f467155c855a16dd636aa65fbaac2615a669b3f417a3f594b7ccb44",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/lowland-near-r3.png": "14d8d0939e93944607bfdba5faf632bc1d43e28554f549c4c92dc656b6b88ce3",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/mountain-island-far-r1.png": "2358ebdca8ae0c6cbc54a6cf62bdccb387890d90ae75474bf0f1c2a4de866759",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/ocean-far-r1.png": "8ab5d5e10d41292cc9d5f33af53f1679ff4c1dcbf32451019a682fa1a4635b1c",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pass-1-depth.png": "9dcf741b38aebfb35f95a25bfe9ae2be07fd1bc7190699fa1f0298126a41650a",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pass-1.png": "2408660c5124b23147c06d376861ea34b3e4c6c5d8d61cd35b6c3a6242435aa3",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pass-2-depth.png": "c688d846d3b016b8c4f46a9c297e7d48196db8b4c03dff2eee744c9796f015d5",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pass-2.png": "2e97f80d338fd018628cdfbbec905362366cfab61af223e5a786246a980ba1b8",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pass-3-depth.png": "f304efa5835623e921fe5e979810267137617dcfe3943a644af69af947c1d550",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pass-3.png": "8857ad8927823ef22c2e4bb4d48fc460c2585e8d7aedbc4f4c762c685e5faba8",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/port-middle-r1.png": "45698cd933717cfedcfc2f0368b1b6feedfff7fadad29361f63d5816691964d8",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pyre-1-depth.png": "d3a2ed225f4fe32a5233cf9e13624594221a6d837ca11b1bfa5679b3444cdf7f",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pyre-1.png": "c8b91db434869e3f5fef7223eec1f67a7da8821516a02b9007b3ac98333fd55b",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pyre-2-depth.png": "2564afd87db535c74a3286807dc789ebb6ea860761c9ccd08434f9370cd2418d",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pyre-2.png": "07189c02a99ac80524929bbda8d488b89f68e5fdddde12970610f6bcf5b54c0e",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pyre-3-depth.png": "59d09bda2024208f8702b17bfb3a09e6b74c0fc902b0c15d7595aedc1aad6b23",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pyre-3.png": "4f3e4d4419c8361d487c31fd91894cbdac5e6fcb93e08e7d17a80e330fe27675",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/rainforest-far-r1.png": "02ccc81fcb92060296d470a6715dd7632537b6ce8884a0b0d58a25929bbed4c8",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/rainforest-middle-r3.png": "0396189fd19bc7ebe4ea22e8208679c8d4ff41e60e10b73d30490658f915abc2",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/rainforest-near-r2.png": "1fc1e45ce797ad03563740ab15e997a00b016cdf2c7d11b42343ea2916656901",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/rural-middle-r1.png": "f83170ff19e6ff5443c0d656eafa1e1233709112ecdd0c3ef7cf685c2ba6ee57",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/spire-1.png": "ff9b735ac43fab9ba799166dd58d76d35f9a8fbc030e1b78ef5e9f5c4242d0f2",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/spire-2-depth.png": "2b2bedfdb5c843487deafdbb094a12a8e4ce75831bb5967a3af4226a56dbcaa7",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/spire-2.png": "cb68b44f3b7f22d76c1a8d28139c9ab737eacd61b9ff1b3ba163ced412a7e140",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/stilt-town-far-r6.png": "174c64ef480ade5fc5abef8a56975f1906427cf78bcbaf1474459ba17f8f4a80",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/uplands-far-r1.png": "7757cd7a74dd9dd8ec002c7ac954c35bddeba896124954567f62fd58cfb6cf04",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/volcanic-far-r2.png": "75deff69ad514e878bf825d2540dfbafc9ef31e042aa9b7eef62c2faa97955d7",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/volcanic-middle-r2.png": "00ce773cd3e2daf02aaa6c284aa15dc9a2bf0795049309c1bfc496c434da330b",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/volcanic-near-r2.png": "1ecd7babb580829b05dd456d9c2504e34bc20dc7552b99c4affd09639fbf855e",
+      "mods/FRLG_VOXEL/assets/horizons/cape.png": "128e5535ccf136126c6b7fc5cb3d3ff0ee48b955bca63a2007657eecbdbaf556",
+      "mods/FRLG_VOXEL/assets/horizons/coastal.png": "ba16aaa07ec79cb9268adf803fd284e6b32c3f6eebb82559e66636b3d7cb02b8",
+      "mods/FRLG_VOXEL/assets/horizons/dry.png": "6ddbf778be8c7b78a09c1618525dd622c53e4e1db23cfca57b238480c906af5b",
+      "mods/FRLG_VOXEL/assets/horizons/eastern.png": "668aecbb59ffb87e053d0b6a261a31087e3c75cada48d3f7f7749554aadf4130",
+      "mods/FRLG_VOXEL/assets/horizons/forest.png": "09f09e6e640abf514291de1e9403f7b2e3891b175e95d9616b56f75e384130d8",
+      "mods/FRLG_VOXEL/assets/horizons/islands.png": "19b96842a00fb10c9ab6f87431a2daba2a256e5a42fd29d4aa696d6dad967b1c",
+      "mods/FRLG_VOXEL/assets/horizons/league.png": "1ccf739a3ddca67fe0e1e62f7d1ae6c82a2adf2087d666ae4e82d29ce05e4012",
+      "mods/FRLG_VOXEL/assets/horizons/northern.png": "2576dd9194dba87c82de4f2738c6ff1a5b8f3b3dd6134cb04bacdd8adbe9304f",
+      "mods/FRLG_VOXEL/assets/horizons/preserve2.png": "96e291b28339c458491d11daffcbc49b78cbf2b2e70812d6f4e135b202017fc8",
+      "mods/FRLG_VOXEL/assets/horizons/reserve1.png": "51f70d46fad464acca50cdd2af361d77aebf5671b22be67f3cf30fdb4603f3db",
+      "mods/FRLG_VOXEL/assets/horizons/reserve2.png": "ac360863baab8d01f60a70dd32a4afcb8e022d4c1765c82cb7c68a3ed9cad80c",
+      "mods/FRLG_VOXEL/assets/horizons/reserve3.png": "cc14215e5aad61990232883fdb130a79c81c34a1d62c6e8aa3a64fd8eb6e3212",
+      "mods/FRLG_VOXEL/assets/horizons/volcanic.png": "30f37dbdbe519cffc4fcd73ac47425d1e963953d14aa93f924df6c3bb48120f2",
+      "mods/FRLG_VOXEL/assets/horizons/woodland.png": "abb67c919ff6aea52e2b6484f314e6ef3acc1dac2041e8ffe9bfedb7c17f1a82",
+      "mods/FRLG_VOXEL/lib/render/NativeHorizonStyle.lua": "ceb10bba7bc35e1bc102afdb39b8c60d9fe809b1ef835aa6be6429cf26eef064",
+      "mods/FRLG_VOXEL/hoenn/lib/clean/CleanView.lua": "9fd41930edb47e2df5d17de56986ade5ffdceeca7e657b8a7774786c08579711",
+      "mods/FRLG_VOXEL/hoenn/lib/clean/NativeFog.lua": "090893b89c11843643b8f1a8ebaf5daa0f611d4ad0c769395edeab07ce72c0b0",
+      "mods/FRLG_VOXEL/hoenn/lib/quest/WeatherHost.lua": "993232dc267039f6a2c2f5b65c036769b69994af68cbc1aabc76cd55dd13f58c",
+      "mods/FRLG_VOXEL/lib/render/Sea.lua": "8e9dce3c010f39f67fcf81829e07349182385c672e0d1907735558c8ad2a6461",
+      "mods/FRLG_VOXEL/lib/render/Shaders.lua": "83c16003baac0c1de1961d3ad5f9a94c65d03f656c6a8656ac8193d8cb4dfec3"
+    }
+  },
+  "quest": {
+    "files": {
+      "mods/FRLG_VOXEL/hoenn/lib/clean/HoennHorizon.lua": {
+        "before": "9aa35bf75918c3c303c24265230e39c73b3ec8d7de8d1baae00dad020642e413",
+        "after": "756cd8a925d4bdd932696bce5abdedac51d7e8fe9cdf3e6da823b9751fe16454",
+        "edits": [
+          [
+            545,
+            546,
+            "profiles/3871/HoennHorizon-15a039730e79.inc"
+          ]
+        ],
+        "ocean": [
+          "EM_BATTLE_FRONTIER_OUTSIDE_EAST",
+          "EM_BATTLE_FRONTIER_OUTSIDE_WEST",
+          "RU_BATTLE_TOWER_OUTSIDE",
+          "SA_BATTLE_TOWER_OUTSIDE"
+        ]
+      },
+      "mods/FRLG_VOXEL/hoenn/lib/clean/HoennWater.lua": {
+        "before": "a7cd3e4c41581cf78899d2f98442eec764c16411f8e930150b82cf416070b496",
+        "after": "61738e12abf92bba2581aafc673cce6d3b28d5bf02f70685b942c06d78d192cd",
+        "edits": [
+          [
+            245,
+            246,
+            "profiles/3871/HoennWater-9a1fd3348a91.inc"
+          ]
+        ]
+      },
+      "mods/FRLG_VOXEL/hoenn/lib/render/Sea.lua": {
+        "before": "8199e856a8cfee6dc12a056694eb5aded6c7065c0e189c8c5ec9ec0830bc9148",
+        "after": "ace2f492f816eb8714fe050a9429e0d0af86d4881004694c1bf75d457276ddb2",
+        "edits": [
+          [
+            161,
+            161,
+            "profiles/3871/Sea-1f1c8d315446.inc"
+          ],
+          [
+            263,
+            264,
+            "profiles/3871/Sea-6f8eade7ce76.inc"
+          ]
+        ]
+      },
+      "mods/FRLG_VOXEL/hoenn/lib/render/View.lua": {
+        "before": "b7f6f896e37ceae017b92a24b04ef4e63dc7c818fad6c40e379d8b3b40b2661b",
+        "after": "05e7a2d2979b38d8feeeebcf234319b197ed2f8aa40c0b779ff881bebec22910",
+        "edits": [
+          [
+            369,
+            370,
+            "profiles/3871/View-257641d6fcf6.inc"
+          ],
+          [
+            715,
+            716,
+            "profiles/3871/View-d6dd76288e3c.inc"
+          ],
+          [
+            786,
+            787,
+            "profiles/3871/View-da7b3d2c2029.inc"
+          ]
+        ]
+      },
+      "mods/FRLG_VOXEL/assets/horizons/placements.lua": {
+        "source": "kanto/placements.lua",
+        "after": "c9338ea7ec68ae687ee92e3ffa126fe1e9dc3023431db7384c82fac1589add0b",
+        "before": "69c45c21465f1066c08c0116d50e117fe79bef4c1f962dc30a34a2b9897cba6f"
+      },
+      "mods/FRLG_VOXEL/assets/horizons/saddle.png": {
+        "source": "kanto/saddle.png",
+        "after": "313f3a9b92aa36628affd7ffaebf30281e1fa63ac22f7f4fba6002087d1b5614"
+      },
+      "mods/FRLG_VOXEL/assets/horizons/placements.json": {
+        "source": "kanto/placements.json",
+        "after": "32f53d59980b1a3220b4ba3ec2f1ea8378437e7bc370eba9ac62f651463315f6",
+        "before": "96e11f4114c8736dc2bc807af5a6a47431fba772a033ce720c0bc66430dd0c2a"
+      },
+      "mods/FRLG_VOXEL/lib/render/Horizons.lua": {
+        "before": "1aa33dd12be34ae58409961cef2bd4b0bae1cf655c8274cf5e670db6c217afd6",
+        "after": "f286bfe1b7b44f4eaf663e61087dc397c244d4ced8b7803a2cc707af56ff9b3d",
+        "edits": [
+          [
+            19,
+            20,
+            "hooks/Horizons-5c79e8d50bf5.inc"
+          ],
+          [
+            31,
+            31,
+            "hooks/Horizons-4e7fdad296be.inc"
+          ],
+          [
+            206,
+            206,
+            "hooks/Horizons-4f64c7e709ca.inc"
+          ]
+        ]
+      },
+      "mods/FRLG_VOXEL/lib/render/WaterSampling.lua": {
+        "before": "2decd97cb757302bf0382f7d47d96cd6b536c1ef9e24f93567a17a53ff117e26",
+        "after": "c2841c5b55d412f645fe163b5a0427faa08e445de7152b3b559bb430a5ddb884",
+        "edits": [
+          [
+            97,
+            97,
+            "profiles/3871/WaterSampling-6b827a106bc2.inc"
+          ]
+        ]
+      },
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/lib/clean/HoennHorizon.lua": {
+        "before": "9aa35bf75918c3c303c24265230e39c73b3ec8d7de8d1baae00dad020642e413",
+        "after": "756cd8a925d4bdd932696bce5abdedac51d7e8fe9cdf3e6da823b9751fe16454",
+        "edits": [
+          [
+            545,
+            546,
+            "profiles/3871/HoennHorizon-15a039730e79.inc"
+          ]
+        ],
+        "ocean": [
+          "EM_BATTLE_FRONTIER_OUTSIDE_EAST",
+          "EM_BATTLE_FRONTIER_OUTSIDE_WEST",
+          "RU_BATTLE_TOWER_OUTSIDE",
+          "SA_BATTLE_TOWER_OUTSIDE"
+        ]
+      },
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/lib/clean/HoennWater.lua": {
+        "before": "a7cd3e4c41581cf78899d2f98442eec764c16411f8e930150b82cf416070b496",
+        "after": "61738e12abf92bba2581aafc673cce6d3b28d5bf02f70685b942c06d78d192cd",
+        "edits": [
+          [
+            245,
+            246,
+            "profiles/3871/HoennWater-9a1fd3348a91.inc"
+          ]
+        ]
+      },
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/lib/render/Sea.lua": {
+        "before": "8199e856a8cfee6dc12a056694eb5aded6c7065c0e189c8c5ec9ec0830bc9148",
+        "after": "ace2f492f816eb8714fe050a9429e0d0af86d4881004694c1bf75d457276ddb2",
+        "edits": [
+          [
+            161,
+            161,
+            "profiles/3871/Sea-1f1c8d315446.inc"
+          ],
+          [
+            263,
+            264,
+            "profiles/3871/Sea-6f8eade7ce76.inc"
+          ]
+        ]
+      },
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/lib/render/View.lua": {
+        "before": "b7f6f896e37ceae017b92a24b04ef4e63dc7c818fad6c40e379d8b3b40b2661b",
+        "after": "05e7a2d2979b38d8feeeebcf234319b197ed2f8aa40c0b779ff881bebec22910",
+        "edits": [
+          [
+            369,
+            370,
+            "profiles/3871/View-257641d6fcf6.inc"
+          ],
+          [
+            715,
+            716,
+            "profiles/3871/View-d6dd76288e3c.inc"
+          ],
+          [
+            786,
+            787,
+            "profiles/3871/View-da7b3d2c2029.inc"
+          ]
+        ]
+      },
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/assets/horizons/placements.lua": {
+        "source": "kanto/placements.lua",
+        "after": "c9338ea7ec68ae687ee92e3ffa126fe1e9dc3023431db7384c82fac1589add0b",
+        "before": "69c45c21465f1066c08c0116d50e117fe79bef4c1f962dc30a34a2b9897cba6f"
+      },
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/assets/horizons/saddle.png": {
+        "source": "kanto/saddle.png",
+        "after": "313f3a9b92aa36628affd7ffaebf30281e1fa63ac22f7f4fba6002087d1b5614"
+      },
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/assets/horizons/placements.json": {
+        "source": "kanto/placements.json",
+        "after": "32f53d59980b1a3220b4ba3ec2f1ea8378437e7bc370eba9ac62f651463315f6",
+        "before": "96e11f4114c8736dc2bc807af5a6a47431fba772a033ce720c0bc66430dd0c2a"
+      },
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/lib/render/Horizons.lua": {
+        "before": "1aa33dd12be34ae58409961cef2bd4b0bae1cf655c8274cf5e670db6c217afd6",
+        "after": "f286bfe1b7b44f4eaf663e61087dc397c244d4ced8b7803a2cc707af56ff9b3d",
+        "edits": [
+          [
+            19,
+            20,
+            "hooks/Horizons-5c79e8d50bf5.inc"
+          ],
+          [
+            31,
+            31,
+            "hooks/Horizons-4e7fdad296be.inc"
+          ],
+          [
+            206,
+            206,
+            "hooks/Horizons-4f64c7e709ca.inc"
+          ]
+        ]
+      },
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/lib/render/WaterSampling.lua": {
+        "before": "2decd97cb757302bf0382f7d47d96cd6b536c1ef9e24f93567a17a53ff117e26",
+        "after": "c2841c5b55d412f645fe163b5a0427faa08e445de7152b3b559bb430a5ddb884",
+        "edits": [
+          [
+            97,
+            97,
+            "profiles/3871/WaterSampling-6b827a106bc2.inc"
+          ]
+        ]
+      },
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/stilt-town-middle-r8.png": {
+        "before": "a5c2c66e1d61afad8f2ba1939dd49d9a9a19652011b2ee249493cb9a8beaa76e",
+        "source": "profiles/3871/stilt-south-r1.png",
+        "after": "d61a4d679327a320708bda10b073ae1d1c84174f72ae35fdd6b3e4a5092196ec"
+      },
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/stilt-town-middle-r8.png": {
+        "before": "a5c2c66e1d61afad8f2ba1939dd49d9a9a19652011b2ee249493cb9a8beaa76e",
+        "source": "profiles/3871/stilt-south-r1.png",
+        "after": "d61a4d679327a320708bda10b073ae1d1c84174f72ae35fdd6b3e4a5092196ec"
+      }
+    },
+    "requires": {
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/ash-far-r1.png": "2e1cbf9af6ec01d62da2844f307772a94a1ba5ff0992cdd5df34b65132d2e068",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/ash-middle-r3.png": "f7a8e28e526119ab9229b54e6093dc8c4ee357595f2f5ac8c66e41c8948a2515",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/ash-near-r1.png": "90d37ceaf23c6adeb5f533668a6ec97e2de2569a0951fe608aba5837fb338c11",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/canopy-town-middle-r2.png": "fd3cdc9345d379ba23307c57d62060e5aa0d74f6036f5f84a6f716bc2b17fc85",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/chimney-1-depth.png": "48af0a5137203f7a0372aed4ea93dcca923f5809afa9e1a26415e7c62b0f9f5d",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/chimney-1.png": "0f06b124489157ce793c305949942b60db68f40f7e6479315f9e8387df83b5f2",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/chimney-2-depth.png": "76898c9d90842a4165029bb59dd73368c7b3559c70ef695a95a98fbe41d45650",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/chimney-2.png": "9dea55b913ae5c5b23d942b15831e264834dde651caa1e927c7a474c2f824270",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/chimney-3-depth.png": "8244d2f56f75569603decca36eaf2917e965785b1a8f75c4d6c235491a4e28ab",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/chimney-3.png": "5ff8c9ed7a29158135505db2065fc3b2cc3aa5c1dd27c55b7bdfb85581e15e09",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/coast-far-r1.png": "3bc4d814c38fbbdd9f4a37d45d3cf7433d584ca88c7ed5f8875e5542b17a1c5c",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/coast-middle-r1.png": "e7cd603d995b11babf2417fa81e83b9dc5d2b66d9192cb9ea26ac2b038d58e84",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/coast-near-r1.png": "177f8790b19158c46507489629f15bb5d7d11cace535330cb33296f187b76eb2",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/corridor-r2.png": "9acc6f38035f4932d046692546bef940fdcb4d15e599238cdc6fd11caf51c44b",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/crater-far-r1.png": "04667f29b5a9443325bdc90c327b830112344123fd311d1d5d1bdfd8e2b707bf",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/crater-middle-r1.png": "3f3afe6167679de61806c0ecf8fca115ace64ca7902a60686b440ec363bc5ea0",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/crater-near-r1.png": "409d25a3994d1ce33e501ed9668ef98f1b9776d635233293cd90234ffddce2b8",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/dense-woods-middle-r2.png": "04a0074aef0896a04701e80a1102e3d734f0ed049caaff41fc052ba00b2aa967",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/desert-far-r2.png": "77d52f80e88812829af15480265905731d4cfb1143567b66f0e445abe0c69f4a",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/desert-middle-r2.png": "a93a140f83ae26cff506f284d48d0a758fc1ca79443acb51aa21d8c0d21a60dd",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/desert-near-r3.png": "7560e41a2ed6e29326e393000d08d1c4e5f8d545d446b44ed09d594060a089f2",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/frontier-middle-r1.png": "1dce3d4c7b9608f109551d3f180f21ff651106b03fde6fcd99be51b2c310dcf3",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/inland-city-middle-r1.png": "24281b82a9bc9abc18e5cd00beafb35f0fb4f8f930bd7b307a5fca4961647b77",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/inlet-1.png": "142ead7eeaa36a442ad3437568d5621632112040639992c898856a8266176b2d",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/inlet-2.png": "de7ff9960f72e42385c09cd053e9931e3640e01cf04e03bd2383f5e0c1417d36",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/inlet-3.png": "40fdf403814ee0c103732a4a71245d39e8d9e8333a3938dad69c7f89ad4cca1d",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/lowland-far-r2.png": "f3528df643c4781b60eeb22e34d7c3ac6fe4590a6c6cf96f240404ded69740d7",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/lowland-middle-r1.png": "8ce00a5d2f467155c855a16dd636aa65fbaac2615a669b3f417a3f594b7ccb44",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/lowland-near-r3.png": "14d8d0939e93944607bfdba5faf632bc1d43e28554f549c4c92dc656b6b88ce3",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/mountain-island-far-r1.png": "2358ebdca8ae0c6cbc54a6cf62bdccb387890d90ae75474bf0f1c2a4de866759",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/ocean-far-r1.png": "8ab5d5e10d41292cc9d5f33af53f1679ff4c1dcbf32451019a682fa1a4635b1c",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pass-1-depth.png": "9dcf741b38aebfb35f95a25bfe9ae2be07fd1bc7190699fa1f0298126a41650a",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pass-1.png": "2408660c5124b23147c06d376861ea34b3e4c6c5d8d61cd35b6c3a6242435aa3",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pass-2-depth.png": "c688d846d3b016b8c4f46a9c297e7d48196db8b4c03dff2eee744c9796f015d5",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pass-2.png": "2e97f80d338fd018628cdfbbec905362366cfab61af223e5a786246a980ba1b8",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pass-3-depth.png": "f304efa5835623e921fe5e979810267137617dcfe3943a644af69af947c1d550",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pass-3.png": "8857ad8927823ef22c2e4bb4d48fc460c2585e8d7aedbc4f4c762c685e5faba8",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/port-middle-r1.png": "45698cd933717cfedcfc2f0368b1b6feedfff7fadad29361f63d5816691964d8",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pyre-1-depth.png": "d3a2ed225f4fe32a5233cf9e13624594221a6d837ca11b1bfa5679b3444cdf7f",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pyre-1.png": "c8b91db434869e3f5fef7223eec1f67a7da8821516a02b9007b3ac98333fd55b",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pyre-2-depth.png": "2564afd87db535c74a3286807dc789ebb6ea860761c9ccd08434f9370cd2418d",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pyre-2.png": "07189c02a99ac80524929bbda8d488b89f68e5fdddde12970610f6bcf5b54c0e",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pyre-3-depth.png": "59d09bda2024208f8702b17bfb3a09e6b74c0fc902b0c15d7595aedc1aad6b23",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pyre-3.png": "4f3e4d4419c8361d487c31fd91894cbdac5e6fcb93e08e7d17a80e330fe27675",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/rainforest-far-r1.png": "02ccc81fcb92060296d470a6715dd7632537b6ce8884a0b0d58a25929bbed4c8",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/rainforest-middle-r3.png": "0396189fd19bc7ebe4ea22e8208679c8d4ff41e60e10b73d30490658f915abc2",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/rainforest-near-r2.png": "1fc1e45ce797ad03563740ab15e997a00b016cdf2c7d11b42343ea2916656901",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/rural-middle-r1.png": "f83170ff19e6ff5443c0d656eafa1e1233709112ecdd0c3ef7cf685c2ba6ee57",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/spire-1.png": "ff9b735ac43fab9ba799166dd58d76d35f9a8fbc030e1b78ef5e9f5c4242d0f2",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/spire-2-depth.png": "2b2bedfdb5c843487deafdbb094a12a8e4ce75831bb5967a3af4226a56dbcaa7",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/spire-2.png": "cb68b44f3b7f22d76c1a8d28139c9ab737eacd61b9ff1b3ba163ced412a7e140",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/stilt-town-far-r6.png": "174c64ef480ade5fc5abef8a56975f1906427cf78bcbaf1474459ba17f8f4a80",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/uplands-far-r1.png": "7757cd7a74dd9dd8ec002c7ac954c35bddeba896124954567f62fd58cfb6cf04",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/volcanic-far-r2.png": "75deff69ad514e878bf825d2540dfbafc9ef31e042aa9b7eef62c2faa97955d7",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/volcanic-middle-r2.png": "00ce773cd3e2daf02aaa6c284aa15dc9a2bf0795049309c1bfc496c434da330b",
+      "mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/volcanic-near-r2.png": "1ecd7babb580829b05dd456d9c2504e34bc20dc7552b99c4affd09639fbf855e",
+      "mods/FRLG_VOXEL/assets/horizons/cape.png": "128e5535ccf136126c6b7fc5cb3d3ff0ee48b955bca63a2007657eecbdbaf556",
+      "mods/FRLG_VOXEL/assets/horizons/coastal.png": "ba16aaa07ec79cb9268adf803fd284e6b32c3f6eebb82559e66636b3d7cb02b8",
+      "mods/FRLG_VOXEL/assets/horizons/dry.png": "6ddbf778be8c7b78a09c1618525dd622c53e4e1db23cfca57b238480c906af5b",
+      "mods/FRLG_VOXEL/assets/horizons/eastern.png": "668aecbb59ffb87e053d0b6a261a31087e3c75cada48d3f7f7749554aadf4130",
+      "mods/FRLG_VOXEL/assets/horizons/forest.png": "09f09e6e640abf514291de1e9403f7b2e3891b175e95d9616b56f75e384130d8",
+      "mods/FRLG_VOXEL/assets/horizons/islands.png": "19b96842a00fb10c9ab6f87431a2daba2a256e5a42fd29d4aa696d6dad967b1c",
+      "mods/FRLG_VOXEL/assets/horizons/league.png": "1ccf739a3ddca67fe0e1e62f7d1ae6c82a2adf2087d666ae4e82d29ce05e4012",
+      "mods/FRLG_VOXEL/assets/horizons/northern.png": "2576dd9194dba87c82de4f2738c6ff1a5b8f3b3dd6134cb04bacdd8adbe9304f",
+      "mods/FRLG_VOXEL/assets/horizons/preserve2.png": "96e291b28339c458491d11daffcbc49b78cbf2b2e70812d6f4e135b202017fc8",
+      "mods/FRLG_VOXEL/assets/horizons/reserve1.png": "51f70d46fad464acca50cdd2af361d77aebf5671b22be67f3cf30fdb4603f3db",
+      "mods/FRLG_VOXEL/assets/horizons/reserve2.png": "ac360863baab8d01f60a70dd32a4afcb8e022d4c1765c82cb7c68a3ed9cad80c",
+      "mods/FRLG_VOXEL/assets/horizons/reserve3.png": "cc14215e5aad61990232883fdb130a79c81c34a1d62c6e8aa3a64fd8eb6e3212",
+      "mods/FRLG_VOXEL/assets/horizons/volcanic.png": "30f37dbdbe519cffc4fcd73ac47425d1e963953d14aa93f924df6c3bb48120f2",
+      "mods/FRLG_VOXEL/assets/horizons/woodland.png": "abb67c919ff6aea52e2b6484f314e6ef3acc1dac2041e8ffe9bfedb7c17f1a82",
+      "mods/FRLG_VOXEL/lib/render/NativeHorizonStyle.lua": "ceb10bba7bc35e1bc102afdb39b8c60d9fe809b1ef835aa6be6429cf26eef064",
+      "mods/FRLG_VOXEL/hoenn/lib/clean/CleanView.lua": "0eacbb1f529422b5e6f36df5bdc26d916fc174d2ce73ddac204e746d953d097e",
+      "mods/FRLG_VOXEL/hoenn/lib/clean/NativeFog.lua": "090893b89c11843643b8f1a8ebaf5daa0f611d4ad0c769395edeab07ce72c0b0",
+      "mods/FRLG_VOXEL/hoenn/lib/quest/WeatherHost.lua": "993232dc267039f6a2c2f5b65c036769b69994af68cbc1aabc76cd55dd13f58c",
+      "mods/FRLG_VOXEL/lib/render/Sea.lua": "49cef1e555a418d2aae596d909c8e36997e54e7b2f353828da379673f068bc8d",
+      "mods/FRLG_VOXEL/lib/render/Shaders.lua": "83c16003baac0c1de1961d3ad5f9a94c65d03f656c6a8656ac8193d8cb4dfec3",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/ash-far-r1.png": "2e1cbf9af6ec01d62da2844f307772a94a1ba5ff0992cdd5df34b65132d2e068",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/ash-middle-r3.png": "f7a8e28e526119ab9229b54e6093dc8c4ee357595f2f5ac8c66e41c8948a2515",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/ash-near-r1.png": "90d37ceaf23c6adeb5f533668a6ec97e2de2569a0951fe608aba5837fb338c11",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/canopy-town-middle-r2.png": "fd3cdc9345d379ba23307c57d62060e5aa0d74f6036f5f84a6f716bc2b17fc85",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/chimney-1-depth.png": "48af0a5137203f7a0372aed4ea93dcca923f5809afa9e1a26415e7c62b0f9f5d",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/chimney-1.png": "0f06b124489157ce793c305949942b60db68f40f7e6479315f9e8387df83b5f2",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/chimney-2-depth.png": "76898c9d90842a4165029bb59dd73368c7b3559c70ef695a95a98fbe41d45650",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/chimney-2.png": "9dea55b913ae5c5b23d942b15831e264834dde651caa1e927c7a474c2f824270",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/chimney-3-depth.png": "8244d2f56f75569603decca36eaf2917e965785b1a8f75c4d6c235491a4e28ab",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/chimney-3.png": "5ff8c9ed7a29158135505db2065fc3b2cc3aa5c1dd27c55b7bdfb85581e15e09",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/coast-far-r1.png": "3bc4d814c38fbbdd9f4a37d45d3cf7433d584ca88c7ed5f8875e5542b17a1c5c",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/coast-middle-r1.png": "e7cd603d995b11babf2417fa81e83b9dc5d2b66d9192cb9ea26ac2b038d58e84",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/coast-near-r1.png": "177f8790b19158c46507489629f15bb5d7d11cace535330cb33296f187b76eb2",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/corridor-r2.png": "9acc6f38035f4932d046692546bef940fdcb4d15e599238cdc6fd11caf51c44b",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/crater-far-r1.png": "04667f29b5a9443325bdc90c327b830112344123fd311d1d5d1bdfd8e2b707bf",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/crater-middle-r1.png": "3f3afe6167679de61806c0ecf8fca115ace64ca7902a60686b440ec363bc5ea0",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/crater-near-r1.png": "409d25a3994d1ce33e501ed9668ef98f1b9776d635233293cd90234ffddce2b8",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/dense-woods-middle-r2.png": "04a0074aef0896a04701e80a1102e3d734f0ed049caaff41fc052ba00b2aa967",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/desert-far-r2.png": "77d52f80e88812829af15480265905731d4cfb1143567b66f0e445abe0c69f4a",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/desert-middle-r2.png": "a93a140f83ae26cff506f284d48d0a758fc1ca79443acb51aa21d8c0d21a60dd",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/desert-near-r3.png": "7560e41a2ed6e29326e393000d08d1c4e5f8d545d446b44ed09d594060a089f2",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/frontier-middle-r1.png": "1dce3d4c7b9608f109551d3f180f21ff651106b03fde6fcd99be51b2c310dcf3",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/inland-city-middle-r1.png": "24281b82a9bc9abc18e5cd00beafb35f0fb4f8f930bd7b307a5fca4961647b77",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/inlet-1.png": "142ead7eeaa36a442ad3437568d5621632112040639992c898856a8266176b2d",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/inlet-2.png": "de7ff9960f72e42385c09cd053e9931e3640e01cf04e03bd2383f5e0c1417d36",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/inlet-3.png": "40fdf403814ee0c103732a4a71245d39e8d9e8333a3938dad69c7f89ad4cca1d",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/lowland-far-r2.png": "f3528df643c4781b60eeb22e34d7c3ac6fe4590a6c6cf96f240404ded69740d7",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/lowland-middle-r1.png": "8ce00a5d2f467155c855a16dd636aa65fbaac2615a669b3f417a3f594b7ccb44",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/lowland-near-r3.png": "14d8d0939e93944607bfdba5faf632bc1d43e28554f549c4c92dc656b6b88ce3",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/mountain-island-far-r1.png": "2358ebdca8ae0c6cbc54a6cf62bdccb387890d90ae75474bf0f1c2a4de866759",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/ocean-far-r1.png": "8ab5d5e10d41292cc9d5f33af53f1679ff4c1dcbf32451019a682fa1a4635b1c",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pass-1-depth.png": "9dcf741b38aebfb35f95a25bfe9ae2be07fd1bc7190699fa1f0298126a41650a",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pass-1.png": "2408660c5124b23147c06d376861ea34b3e4c6c5d8d61cd35b6c3a6242435aa3",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pass-2-depth.png": "c688d846d3b016b8c4f46a9c297e7d48196db8b4c03dff2eee744c9796f015d5",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pass-2.png": "2e97f80d338fd018628cdfbbec905362366cfab61af223e5a786246a980ba1b8",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pass-3-depth.png": "f304efa5835623e921fe5e979810267137617dcfe3943a644af69af947c1d550",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pass-3.png": "8857ad8927823ef22c2e4bb4d48fc460c2585e8d7aedbc4f4c762c685e5faba8",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/port-middle-r1.png": "45698cd933717cfedcfc2f0368b1b6feedfff7fadad29361f63d5816691964d8",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pyre-1-depth.png": "d3a2ed225f4fe32a5233cf9e13624594221a6d837ca11b1bfa5679b3444cdf7f",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pyre-1.png": "c8b91db434869e3f5fef7223eec1f67a7da8821516a02b9007b3ac98333fd55b",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pyre-2-depth.png": "2564afd87db535c74a3286807dc789ebb6ea860761c9ccd08434f9370cd2418d",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pyre-2.png": "07189c02a99ac80524929bbda8d488b89f68e5fdddde12970610f6bcf5b54c0e",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pyre-3-depth.png": "59d09bda2024208f8702b17bfb3a09e6b74c0fc902b0c15d7595aedc1aad6b23",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/pyre-3.png": "4f3e4d4419c8361d487c31fd91894cbdac5e6fcb93e08e7d17a80e330fe27675",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/rainforest-far-r1.png": "02ccc81fcb92060296d470a6715dd7632537b6ce8884a0b0d58a25929bbed4c8",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/rainforest-middle-r3.png": "0396189fd19bc7ebe4ea22e8208679c8d4ff41e60e10b73d30490658f915abc2",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/rainforest-near-r2.png": "1fc1e45ce797ad03563740ab15e997a00b016cdf2c7d11b42343ea2916656901",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/rural-middle-r1.png": "f83170ff19e6ff5443c0d656eafa1e1233709112ecdd0c3ef7cf685c2ba6ee57",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/spire-1.png": "ff9b735ac43fab9ba799166dd58d76d35f9a8fbc030e1b78ef5e9f5c4242d0f2",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/spire-2-depth.png": "2b2bedfdb5c843487deafdbb094a12a8e4ce75831bb5967a3af4226a56dbcaa7",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/spire-2.png": "cb68b44f3b7f22d76c1a8d28139c9ab737eacd61b9ff1b3ba163ced412a7e140",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/stilt-town-far-r6.png": "174c64ef480ade5fc5abef8a56975f1906427cf78bcbaf1474459ba17f8f4a80",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/uplands-far-r1.png": "7757cd7a74dd9dd8ec002c7ac954c35bddeba896124954567f62fd58cfb6cf04",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/volcanic-far-r2.png": "75deff69ad514e878bf825d2540dfbafc9ef31e042aa9b7eef62c2faa97955d7",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/volcanic-middle-r2.png": "00ce773cd3e2daf02aaa6c284aa15dc9a2bf0795049309c1bfc496c434da330b",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/assets/hoenn-horizons/volcanic-near-r2.png": "1ecd7babb580829b05dd456d9c2504e34bc20dc7552b99c4affd09639fbf855e",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/assets/horizons/cape.png": "128e5535ccf136126c6b7fc5cb3d3ff0ee48b955bca63a2007657eecbdbaf556",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/assets/horizons/coastal.png": "ba16aaa07ec79cb9268adf803fd284e6b32c3f6eebb82559e66636b3d7cb02b8",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/assets/horizons/dry.png": "6ddbf778be8c7b78a09c1618525dd622c53e4e1db23cfca57b238480c906af5b",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/assets/horizons/eastern.png": "668aecbb59ffb87e053d0b6a261a31087e3c75cada48d3f7f7749554aadf4130",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/assets/horizons/forest.png": "09f09e6e640abf514291de1e9403f7b2e3891b175e95d9616b56f75e384130d8",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/assets/horizons/islands.png": "19b96842a00fb10c9ab6f87431a2daba2a256e5a42fd29d4aa696d6dad967b1c",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/assets/horizons/league.png": "1ccf739a3ddca67fe0e1e62f7d1ae6c82a2adf2087d666ae4e82d29ce05e4012",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/assets/horizons/northern.png": "2576dd9194dba87c82de4f2738c6ff1a5b8f3b3dd6134cb04bacdd8adbe9304f",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/assets/horizons/preserve2.png": "96e291b28339c458491d11daffcbc49b78cbf2b2e70812d6f4e135b202017fc8",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/assets/horizons/reserve1.png": "51f70d46fad464acca50cdd2af361d77aebf5671b22be67f3cf30fdb4603f3db",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/assets/horizons/reserve2.png": "ac360863baab8d01f60a70dd32a4afcb8e022d4c1765c82cb7c68a3ed9cad80c",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/assets/horizons/reserve3.png": "cc14215e5aad61990232883fdb130a79c81c34a1d62c6e8aa3a64fd8eb6e3212",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/assets/horizons/volcanic.png": "30f37dbdbe519cffc4fcd73ac47425d1e963953d14aa93f924df6c3bb48120f2",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/assets/horizons/woodland.png": "abb67c919ff6aea52e2b6484f314e6ef3acc1dac2041e8ffe9bfedb7c17f1a82",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/lib/render/NativeHorizonStyle.lua": "ceb10bba7bc35e1bc102afdb39b8c60d9fe809b1ef835aa6be6429cf26eef064",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/lib/clean/CleanView.lua": "0eacbb1f529422b5e6f36df5bdc26d916fc174d2ce73ddac204e746d953d097e",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/lib/clean/NativeFog.lua": "090893b89c11843643b8f1a8ebaf5daa0f611d4ad0c769395edeab07ce72c0b0",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/hoenn/lib/quest/WeatherHost.lua": "993232dc267039f6a2c2f5b65c036769b69994af68cbc1aabc76cd55dd13f58c",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/lib/render/Sea.lua": "49cef1e555a418d2aae596d909c8e36997e54e7b2f353828da379673f068bc8d",
+      "quest-runtime/kanto-q85/mods/FRLG_VOXEL/lib/render/Shaders.lua": "83c16003baac0c1de1961d3ad5f9a94c65d03f656c6a8656ac8193d8cb4dfec3"
+    }
+  }
+}

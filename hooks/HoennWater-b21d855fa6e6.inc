@@ -1,0 +1,1 @@
+   localMirror=strength*pondParams.y;
