@@ -4,23 +4,19 @@
 
 **Private preview · 0.3.0-rc.3** &nbsp; · &nbsp; [Setup](#setup) &nbsp; · &nbsp; [Release notes](RELEASE.md) &nbsp; · &nbsp; [Source kit](distribution/README.md)
 
-## At eye level
+## At eye level · Renderer 3894
 
-These desktop captures show the view from player height with the game's lighting and fog. Select any image to open the full 960 × 640 frame.
+These desktop previews use the [Six Island shoreline update](profiles/3894/README.md) with the existing scenery, scale and fog. Select any view to open its full 960 × 640 frame.
 
-| Safari Zone Center · FireRed | Outcast Island · LeafGreen |
+| **Safari Zone Center · FireRed** | **Outcast Island · LeafGreen** |
 | :--- | :--- |
-| [![Acacias rise above the tall grass and recede into green hills west of Safari Zone Center.](docs/images/kanto-safari.png)](docs/images/kanto-safari.png) | [![South of Outcast Island, rocky reefs lead toward distant islands under a peach sky.](docs/images/sevii-outcast.png)](docs/images/sevii-outcast.png) |
+| [![Grass and acacias frame a path through the Kanto Safari Zone.](docs/images/kanto-safari.png)](docs/images/kanto-safari.png) | [![A rocky reef leads southeast toward a distant ridge on Six Island.](docs/images/sevii-outcast.png)](docs/images/sevii-outcast.png) |
 | **Route 121 · Sapphire** | **Mt. Pyre summit · Emerald** |
-| [![Looking west from Lilycove along Route 121, a broad tree crown stands above the forest.](docs/images/hoenn-lilycove.png)](docs/images/hoenn-lilycove.png) | [![From a terrace on Mt. Pyre, wooded hills stretch south across the valley.](docs/images/hoenn-summit.png)](docs/images/hoenn-summit.png) |
+| [![Looking south-southwest from Route 121 across the rocks and reflections at the foot of Mt. Pyre.](docs/images/hoenn-route121.png)](docs/images/hoenn-route121.png) | [![Looking south between the summit terraces toward the forested valley.](docs/images/hoenn-summit.png)](docs/images/hoenn-summit.png) |
+| **Route 121 channel · Ruby** | **Outcast Island west · LeafGreen** |
+| [![Looking west along the channel between the mountain and the wooded north bank.](docs/images/hoenn-pyre.png)](docs/images/hoenn-pyre.png) | [![A forested slope meets the sea beyond the western reef.](docs/images/sevii-west.png)](docs/images/sevii-west.png) |
 
-## Mt. Pyre from Route 121
-
-In Ruby, the treetop on the right used to rise above Mt. Pyre. The updated forest sits below the peak, so you can follow the mountain's outline from the road. Both shots face west-southwest from the same spot with the same camera and fog.
-
-| Before · Build 3890 | After · Build 3892 |
-| :--- | :--- |
-| [![In Ruby, the tall canopy on the right reaches above the mountain crest.](docs/images/pyre-3890.png)](docs/images/pyre-3890.png) | [![The lower canopy leaves the summit clearly visible above the trees.](docs/images/pyre-3892.png)](docs/images/pyre-3892.png) |
+From Route 121, look across the water to see the terraced slopes of Mt. Pyre. Turn west and the channel opens up between the mountain and the forest. On Six Island, the southern ridge sits much farther offshore than the trees to the west.
 
 ## Setup
 
@@ -28,6 +24,8 @@ Turn on **Regional Horizons** (`contextual_horizons`) in your host's game profil
 
 - **Combined build 3892** already includes the Mt. Pyre update. No additional patch is needed.
 - **Five Lab 3890** users can [check compatibility and build the patch](distribution/README.md) from an existing host. The update applies to Ruby, Sapphire and Emerald. FireRed and LeafGreen keep their existing scenery.
+
+The Six Island fix shown above is a development preview. The RC3 source kit covers Mt. Pyre only.
 
 The standalone FRLG Voxel Engine 0.9.1 lacks the required Hoenn module. The overlay ZIPs are build inputs and cannot be installed directly on a headset.
 
