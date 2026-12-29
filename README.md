@@ -1,14 +1,40 @@
-# Gen 3 Horizons
+![Gen 3 Horizons](docs/images/gen3-horizons.png)
 
-Based on Gen 3 Horizons by HimioneGranger (https://github.com/HimioneGranger/gen3-horizons)
+**Gen 3 Horizons** adds distant scenery to **FireRed, LeafGreen, Ruby, Sapphire and Emerald**. Look across the grasslands of Kanto, out to sea in the Sevii Islands, or down into the valleys of Hoenn. As you walk, nearby treetops shift faster than distant ridges, giving the landscape depth.
 
-Original Horizons code and documentation use [GPLv3 with attribution](ATTRIBUTION.md). For the standalone patch builder use the [source kit](distribution/README.md). This private development tree also holds material outside that grant.
+**Private preview · 0.3.0-rc.3** &nbsp; · &nbsp; [Setup](#setup) &nbsp; · &nbsp; [Release notes](RELEASE.md) &nbsp; · &nbsp; [Source kit](distribution/README.md)
 
-One renderer extension covers **FireRed, LeafGreen, Ruby, Sapphire and Emerald**. Turn on **Regional Horizons** (`contextual_horizons`) in the host game profile. The renderer selects Kanto, Sevii or Hoenn automatically. The same setting controls the layered scenery across the five games.
+## At eye level
 
-**Private preview · 0.3.0-rc.3** · [Release notes](RELEASE.md) · [Distribution status](NOTICE.md)
+These desktop captures show the view from player height with the game's lighting and fog. Select any image to open the full 960 × 640 frame.
 
-## Choose a host
+| Safari Zone Center · FireRed | Outcast Island · LeafGreen |
+| :--- | :--- |
+| [![Acacias rise above the tall grass and recede into green hills west of Safari Zone Center.](docs/images/kanto-safari.png)](docs/images/kanto-safari.png) | [![South of Outcast Island, rocky reefs lead toward distant islands under a peach sky.](docs/images/sevii-outcast.png)](docs/images/sevii-outcast.png) |
+| **Route 121 · Sapphire** | **Mt. Pyre summit · Emerald** |
+| [![Looking west from Lilycove along Route 121, a broad tree crown stands above the forest.](docs/images/hoenn-lilycove.png)](docs/images/hoenn-lilycove.png) | [![From a terrace on Mt. Pyre, wooded hills stretch south across the valley.](docs/images/hoenn-summit.png)](docs/images/hoenn-summit.png) |
+
+## Mt. Pyre from Route 121
+
+In Ruby, the treetop on the right used to rise above Mt. Pyre. The updated forest sits below the peak, so you can follow the mountain's outline from the road. Both shots face west-southwest from the same spot with the same camera and fog.
+
+| Before · Build 3890 | After · Build 3892 |
+| :--- | :--- |
+| [![In Ruby, the tall canopy on the right reaches above the mountain crest.](docs/images/pyre-3890.png)](docs/images/pyre-3890.png) | [![The lower canopy leaves the summit clearly visible above the trees.](docs/images/pyre-3892.png)](docs/images/pyre-3892.png) |
+
+## Setup
+
+Turn on **Regional Horizons** (`contextual_horizons`) in your host's game profile. The renderer picks the scenery for your location automatically.
+
+- **Combined build 3892** already includes the Mt. Pyre update. No additional patch is needed.
+- **Five Lab 3890** users can [check compatibility and build the patch](distribution/README.md) from an existing host. The update applies to Ruby, Sapphire and Emerald. FireRed and LeafGreen keep their existing scenery.
+
+The standalone FRLG Voxel Engine 0.9.1 lacks the required Hoenn module. The overlay ZIPs are build inputs and cannot be installed directly on a headset.
+
+<details>
+<summary><strong>Developer guide · Build, verify and roll back</strong></summary>
+
+### Choose a host
 
 | Input | Profile | Output |
 | --- | --- | --- |
@@ -16,9 +42,9 @@ One renderer extension covers **FireRed, LeafGreen, Ruby, Sapphire and Emerald**
 | Combined 3892 source with matching water changes | `--host 3892` | Same module, accepted unchanged if already present |
 | Earlier 3871 or 3836 host | `--host 3871` or `--host 3836` | Historical integration only |
 
-The host supplies the existing artwork, lighting, water and game renderer. The 3890 overlays carry only the Mt. Pyre update. A host with the matching 3892 integration already has it. The ZIPs cannot run independently or be sideloaded as applications. Each platform uses one ZIP for all five games.
+Each platform uses one ZIP for all five games. The host supplies the artwork, lighting, water and renderer. The 3890 overlay carries only the Mt. Pyre update.
 
-## Build from the original host
+### Build from the original host
 
 Use Python 3.11 or newer and LuaJIT. Run these commands from the repository root. Substitute the paths to the matching original inputs. Start with an empty output directory.
 
@@ -38,10 +64,20 @@ Windows accepts the tester or private host. Mobile also accepts the matching int
 
 The offline checks need no game files. The archive check verifies exact ZIP digests from [SHA256SUMS](SHA256SUMS), module paths, payload hashes, caldera behavior and border geometry. ZIP compression differences can change archive hashes across toolchains. Investigate mismatches before distributing a build.
 
-## Integrate and roll back
+### Integrate and roll back
 
 1. Merge the exact paths in the matching ZIP at the game filesystem root before generating host asset hashes, update manifests and signatures. Keep the Quest fallback and active `quest-runtime/kanto-q85` trees in sync.
 2. Rebuild with the host tools and verify both the selected renderer and its signature. Check the loaded module against the recipe's output hash. For the approved forest projection see [Mt. Pyre](profiles/3890/README.md).
 3. Restore the original host or rebuild from the untouched baseline to roll back. Keep saves and settings separate.
 
 The older root manifests, local artwork and `src/HoennHorizon.lua` support the 3836 builder. Use the profile selector for newer hosts. Never copy the legacy renderer over a current build.
+
+</details>
+
+## Credits and license
+
+Based on Gen 3 Horizons by HimioneGranger (https://github.com/HimioneGranger/gen3-horizons)
+
+Based on the Pokemon Gen 1 Recompilation Project by BOIS CLUB GAMES, LLC (https://github.com/bryanthaboi/gen1recomp).
+
+The original Horizons code and documentation use [GPLv3](LICENSE) with [attribution](ATTRIBUTION.md). The [source kit](distribution/README.md) is the redistribution package. Artwork, screenshots and third-party host files are outside that grant. See the [distribution notes](NOTICE.md) for details.
