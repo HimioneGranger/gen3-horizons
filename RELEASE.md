@@ -2,9 +2,15 @@
 
 Based on Gen 3 Horizons by HimioneGranger (https://github.com/HimioneGranger/gen3-horizons)
 
-**Internal integration packages.** Keep these full-module ZIPs in private testing. The separate [source kit](distribution/README.md) reproduces the local change from an authorized input without shipping the original renderer. See [attribution](ATTRIBUTION.md).
+**Public source release.** The repository includes the scenery and renderer integration for FireRed, LeafGreen, Ruby, Sapphire and Emerald. A compatible host is required.
 
-A unified private candidate for FireRed, LeafGreen, Ruby, Sapphire and Emerald. Pick one ZIP for the host platform. Each contains only the changed renderer module, including both copies on Quest.
+**Planned support** · HeartGold and SoulSilver (HGSS) are planned for a future update. This release includes no HGSS code, artwork or profiles.
+
+## Internal integration packages
+
+ Keep these full-module ZIPs in private testing. The separate [source kit](distribution/README.md) reproduces the local change from an authorized input without shipping the original renderer. See [attribution](ATTRIBUTION.md).
+
+Internal build instructions for the unified candidate for FireRed, LeafGreen, Ruby, Sapphire and Emerald. Pick one ZIP for the host platform. Each contains only the changed renderer module, including both copies on Quest.
 
 ## What changed
 
