@@ -2,7 +2,9 @@
 
 **Gen 3 Horizons** adds distant scenery to **FireRed, LeafGreen, Ruby, Sapphire and Emerald**. Look across the grasslands of Kanto, out to sea in the Sevii Islands, or down into the valleys of Hoenn. As you walk, nearby treetops shift faster than distant ridges, giving the landscape depth.
 
-**Private preview · 0.3.0-rc.3** &nbsp; · &nbsp; [Setup](#setup) &nbsp; · &nbsp; [Release notes](RELEASE.md) &nbsp; · &nbsp; [Source kit](distribution/README.md)
+**Public release candidate · 0.3.0-rc.3** &nbsp; · &nbsp; [Setup](#setup) &nbsp; · &nbsp; [Release notes](RELEASE.md) &nbsp; · &nbsp; [Source kit](distribution/README.md)
+
+**Planned support** · HeartGold and SoulSilver (HGSS) are planned for a future update. This release includes no HGSS code, artwork or profiles.
 
 ## At eye level · Renderer 3894
 
@@ -78,4 +80,4 @@ Based on Gen 3 Horizons by HimioneGranger (https://github.com/HimioneGranger/gen
 
 Based on the Pokemon Gen 1 Recompilation Project by BOIS CLUB GAMES, LLC (https://github.com/bryanthaboi/gen1recomp).
 
-The original Horizons code and documentation use [GPLv3](LICENSE) with [attribution](ATTRIBUTION.md). The [source kit](distribution/README.md) is the redistribution package. Artwork, screenshots and third-party host files are outside that grant. See the [distribution notes](NOTICE.md) for details.
+See [GPLv3](LICENSE) and [attribution](ATTRIBUTION.md). The GPLv3 grant with attribution covers HimioneGranger’s original Horizons code, renderer integration, artwork and documentation to the extent owned by HimioneGranger. Third-party code, game assets and screenshots retain their respective rights. The [source kit](distribution/README.md) is a smaller, code-only option. See [distribution notes](NOTICE.md).
