@@ -1,6 +1,6 @@
 # Gen 3 Horizons license and attribution
 
-Copyright (C) 2026 HimioneGranger
+Copyright (C) 2026-2027 HimioneGranger
 
 HimioneGranger licenses the original Gen 3 Horizons code, renderer integration, artwork and documentation under the [GNU General Public License, version 3 only](LICENSE), with the attribution term below. You may use, modify and redistribute that material under those terms. It comes without warranty, including any warranty of merchantability or fitness for a particular purpose.
 

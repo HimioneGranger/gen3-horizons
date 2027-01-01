@@ -1,12 +1,32 @@
 ![Gen 3 Horizons](docs/images/gen3-horizons.png)
 
-**Gen 3 Horizons** adds distant scenery to **FireRed, LeafGreen, Ruby, Sapphire and Emerald**. Look across the grasslands of Kanto, out to sea in the Sevii Islands, or down into the valleys of Hoenn. As you walk, nearby treetops shift faster than distant ridges, giving the landscape depth.
+# Gen 3 Horizons 1.0
 
-**Public release candidate · 0.3.0-rc.3** &nbsp; · &nbsp; [Setup](#setup) &nbsp; · &nbsp; [Release notes](RELEASE.md) &nbsp; · &nbsp; [Source kit](distribution/README.md)
+**Now supports HeartGold and SoulSilver.** Look north beside Blackthorn Gym and watch the pines move against the snowy ridge. The two layers stay anchored to the landscape as you turn, and the host's fog and sky colors change with the weather.
 
-**Planned support** · HeartGold and SoulSilver (HGSS) are planned for a future update. This release includes no HGSS code, artwork or profiles.
+[Get 1.0.0](https://github.com/HimioneGranger/gen3-horizons/releases/tag/v1.0.0) · [Setup](#setup) · [HGSS integration](hgss/README.md) · [Release notes](RELEASE.md)
 
-## At eye level · Renderer 3894
+| Games | Regions |
+| --- | --- |
+| HeartGold and SoulSilver | Johto, Kanto and bonus areas |
+| FireRed and LeafGreen | Kanto and the Sevii Islands |
+| Ruby, Sapphire and Emerald | Hoenn |
+
+## HeartGold and SoulSilver at eye level
+
+The HGSS renderer uses **55 panoramas across 111 outdoor map IDs** in each game. Its version of Kanto has its own scenery. Seven panoramas now give distant pines wider, stepped branches, from Blackthorn and Routes 45 and 46 to the slopes of Mt. Silver.
+
+These desktop views use the same 41 m fog and level camera in both games. Select a picture to see the full frame.
+
+| **Blackthorn City · HeartGold** | **Route 28 · SoulSilver** |
+| :--- | :--- |
+| [![Pine crowns rise in layers beyond the pond and gym.](docs/images/hgss/blackthorn.png)](docs/images/hgss/blackthorn.png) | [![A trail leads toward the snowy ridges of Mt. Silver.](docs/images/hgss/route28.png)](docs/images/hgss/route28.png) |
+| **Ilex Forest · HeartGold** | **Route 22 · SoulSilver** |
+| [![Treetops frame the distant ridge across the pond.](docs/images/hgss/ilex.png)](docs/images/hgss/ilex.png) | [![The western road runs between trees and a terraced bank.](docs/images/hgss/route22.png)](docs/images/hgss/route22.png) |
+| **Viridian Forest · HeartGold** | **Mt. Silver Cave · SoulSilver** |
+| [![Stepped pine crowns line the western slopes beyond the clearing.](docs/images/hgss/viridian.png)](docs/images/hgss/viridian.png) | [![A hillside trail overlooks the wooded slopes across the mist.](docs/images/hgss/silver.png)](docs/images/hgss/silver.png) |
+
+## Kanto, Sevii and Hoenn
 
 These desktop previews use the [Six Island shoreline update](profiles/3894/README.md) with the existing scenery, scale and fog. Select any view to open its full 960 × 640 frame.
 
@@ -22,17 +42,23 @@ From Route 121, look across the water to see the terraced slopes of Mt. Pyre. Tu
 
 ## Setup
 
+### HeartGold and SoulSilver
+
+Use a compatible HGSS first-person host. In the Windows Wooble r3 build, the revised scenery loads automatically outdoors. For earlier compatible builds, see the [HGSS host check and setup guide](hgss/README.md). The public release includes the renderer integration, source and artwork. Bring your own host and game data. Desktop testing covers both titles. Headset testing is still pending.
+
+### FireRed, LeafGreen, Ruby, Sapphire and Emerald
+
 Turn on **Regional Horizons** (`contextual_horizons`) in your host's game profile. The renderer picks the scenery for your location automatically.
 
 - **Combined build 3892** already includes the Mt. Pyre update. No additional patch is needed.
 - **Five Lab 3890** users can [check compatibility and build the patch](distribution/README.md) from an existing host. The update applies to Ruby, Sapphire and Emerald. FireRed and LeafGreen keep their existing scenery.
 
-The Six Island fix shown above is a development preview. The RC3 source kit covers Mt. Pyre only.
+The Six Island fix shown above is a development preview. The Gen 3 source kit covers Mt. Pyre only.
 
 The standalone FRLG Voxel Engine 0.9.1 lacks the required Hoenn module. The overlay ZIPs are build inputs and cannot be installed directly on a headset.
 
 <details>
-<summary><strong>Developer guide · Build, verify and roll back</strong></summary>
+<summary><strong>Gen 3 developer guide · Build, verify and roll back</strong></summary>
 
 ### Choose a host
 

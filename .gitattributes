@@ -9,3 +9,6 @@ kanto/placements.json -text
 LICENSE text eol=lf
 distribution/LICENSE text eol=lf
 notices/FRLG-ENGINE-BETA-LICENSE.txt -text
+# Match the exact bytes of the HGSS renderer in integrated builds.
+hgss/lab/landscape.lua -text whitespace=cr-at-eol,-blank-at-eof,-blank-at-eol
+hgss/source/*.js text eol=lf

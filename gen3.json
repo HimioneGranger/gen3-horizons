@@ -1,10 +1,15 @@
 {
   "id": "gen3-horizons",
   "name": "Gen 3 Horizons",
-  "version": "0.3.0-rc.3",
+  "version": "1.0.0",
   "defaultBuild": 3890,
   "combinedSource": 3892,
-  "supportedBuilds": [3892, 3890, 3871, 3836],
+  "supportedBuilds": [
+    3892,
+    3890,
+    3871,
+    3836
+  ],
   "legacyBuild": 3836,
   "host": "FRLG_VOXEL",
   "setting": "contextual_horizons",
@@ -14,5 +19,8 @@
     "ruby": "Hoenn",
     "sapphire": "Hoenn",
     "emerald": "Hoenn"
+  },
+  "additionalProfiles": {
+    "hgss": "hgss/profile.json"
   }
 }
